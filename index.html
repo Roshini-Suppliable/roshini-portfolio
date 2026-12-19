@@ -1,0 +1,825 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Roshini — Growth Marketer</title>
+<meta name="description" content="Roshini: growth marketer and founder. Paid acquisition on Google, Meta and LinkedIn, GA4 and app funnels, SEO and brand. Moving to Utrecht in February 2027, open to full-time roles anywhere.">
+<meta property="og:type" content="website"><meta property="og:title" content="Roshini — Growth Marketer"><meta property="og:description" content="Paid acquisition, analytics and brand, backed by real GA4 data. Open to full-time roles anywhere.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%233b3df0'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='18' fill='white' text-anchor='middle'%3ER%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm, assured, personal; the work does the talking.
+   IDEA: a portfolio that behaves like a film reel of her campaigns: cards stream, stack, spin and land in a grid.
+   PICTURE: scroll-driven 3D cards (ads, dashboards, brands) flowing through the headline, then a tunnel into blue.
+   COLOUR+TYPE: paper #e9e8e4, ink #141414, mute #77756f, blue #3b3df0, night #0b0b10. Instrument Serif + Inter + JetBrains Mono labels.
+   LAYOUT: sticky full-screen scenes (hero, stack, tunnel), then a blue work grid, ideas, about and contact. */
+:root{--bg:#e9e8e4;--ink:#141414;--mute:#77756f;--line:#d6d4ce;--acc:#3b3df0;--night:#0b0b10;--pad:clamp(18px,3.4vw,44px);--o:cubic-bezier(.16,1,.3,1)}
+[hidden]{display:none!important}*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background-image:linear-gradient(rgba(0,0,0,.025) 1px,transparent 1px);background-size:100% 4px}
+a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;cursor:pointer}
+.serif{font-family:'Instrument Serif',Georgia,serif;font-weight:400;letter-spacing:-.025em;line-height:.98}
+.serif em{font-style:italic}
+.mono{font:500 11px/1.4 'JetBrains Mono',ui-monospace,monospace;letter-spacing:.04em;text-transform:uppercase}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:36px;padding:0 14px;border-radius:99px;background:var(--acc);color:#fff;font-weight:500;font-size:13px;border:0;transition:transform .3s var(--o),box-shadow .3s}
+.btn:hover{transform:translateY(-1px);box-shadow:0 8px 20px -8px var(--acc)}
+.stage{position:sticky;top:0;height:100svh;overflow:hidden}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:fixed;top:0;left:0;right:0;z-index:100;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:14px var(--pad);transition:color .4s}
+.logo{display:flex;align-items:center;gap:7px;font-weight:600;font-size:15px;letter-spacing:-.02em}
+.logo svg{width:16px;height:16px}
+.nm{display:flex;gap:2px;background:rgba(255,255,255,.6);backdrop-filter:blur(10px);border-radius:99px;padding:3px;transition:background .4s}
+.nm a{font-size:12px;padding:5px 12px;border-radius:99px;transition:background .3s,color .3s}
+.nm a.on{background:var(--ink);color:#fff}
+nav .btn{justify-self:end}
+nav.dark{color:#fff}nav.dark .nm{background:rgba(255,255,255,.12)}nav.dark .nm a.on{background:#fff;color:var(--ink)}
+nav.blue .btn{background:#fff;color:var(--acc)}
+@media(max-width:720px){nav{grid-template-columns:1fr auto}.nm{display:none}}
+</style>
+<nav id="nav"><a class="logo" href="#top"><svg viewBox="0 0 16 16"><path d="M3 13 9 3l4 2-6 10z" fill="var(--acc)"/></svg>roshini</a>
+<div class="nm" id="nm"><a href="#top" data-s="top">Home</a><a href="#kit" data-s="kit">Toolkit</a><a href="#dash" data-s="dash">Numbers</a><a href="#tests" data-s="tests">Tests</a><a href="#play" data-s="play">Playbook</a><a href="#calc" data-s="calc">Calculators</a><a href="#work" data-s="work">Work</a><a href="#ideas" data-s="ideas">Ideas</a><a href="#contact" data-s="contact">Contact</a></div>
+<a class="btn" href="mailto:roshini@suppliable.in">Email me ↗</a></nav>
+
+<style>
+#top{height:230vh;position:relative}
+#top .stage{display:grid;place-items:center;text-align:center}
+.avail{position:absolute;z-index:3;top:clamp(78px,11vh,104px);left:50%;transform:translateX(-50%);display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:4px 0;margin:0;padding:7px 14px;border-radius:99px;background:rgba(255,255,255,.72);backdrop-filter:blur(8px);border:1px solid var(--line);font-size:12.5px;line-height:1.3;color:var(--ink);width:max-content;max-width:calc(100vw - 32px)}
+.avail span+span::before{content:"";display:inline-block;width:3px;height:3px;border-radius:50%;background:var(--mute);margin:0 10px;vertical-align:middle}
+.avail i{width:8px;height:8px;border-radius:50%;background:#1fbf6a;margin-right:9px;box-shadow:0 0 0 0 rgba(31,191,106,.5);animation:pulse 2.4s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 7px rgba(31,191,106,0)}100%{box-shadow:0 0 0 0 rgba(31,191,106,0)}}
+@media(max-width:620px){.avail{border-radius:14px;font-size:12px;top:72px;padding:9px 14px;flex-direction:column;gap:2px}.avail span+span::before{display:none}.avail i{position:absolute;left:12px;top:14px}.avail{padding-left:28px}}
+@media(prefers-reduced-motion:reduce){.avail i{animation:none}}
+.hl{position:relative;z-index:2;pointer-events:none;transition:filter .2s}
+.hl h1{font-size:clamp(54px,9vw,140px);margin:0}
+.hcta{pointer-events:auto;margin-top:clamp(18px,3vh,30px);display:grid;justify-items:center;gap:14px;opacity:0;transform:translateY(10px);transition:opacity 1s var(--o) .9s,transform 1s var(--o) .9s}body.ready .hcta{opacity:1;transform:none}
+.hcta p{margin:0;font-size:clamp(15px,1.4vw,18px);color:var(--ink)}.hcta>div{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}.btn.ghost{background:rgba(255,255,255,.7);color:var(--ink);border:1px solid var(--line)}
+.hl h1 span{display:block}
+.hl .gap{height:clamp(50px,9vh,90px);display:grid;place-items:center;color:var(--acc);font:400 12px/1.5 Inter,sans-serif;letter-spacing:0}
+.hl .w{display:inline-block;opacity:0;transform:translateY(.35em);filter:blur(8px);transition:opacity 1s var(--o),transform 1s var(--o),filter 1s var(--o)}
+body.ready .hl .w{opacity:1;transform:none;filter:none}
+#rib{position:absolute;inset:0}
+.cd{position:absolute;left:0;top:0;width:clamp(130px,15vw,230px);aspect-ratio:4/3;border-radius:6px;overflow:hidden;will-change:transform;box-shadow:0 20px 40px -24px rgba(0,0,0,.5);backface-visibility:hidden}
+.hint{position:absolute;bottom:22px;left:50%;transform:translateX(-50%);color:var(--mute);display:grid;justify-items:center;gap:8px;z-index:3}
+.hint i{width:14px;height:22px;border:1.5px solid var(--acc);border-radius:9px;position:relative}
+.hint i::after{content:"";position:absolute;left:50%;top:4px;width:2px;height:4px;background:var(--acc);transform:translateX(-50%);animation:sc 1.6s infinite}
+@keyframes sc{60%{transform:translate(-50%,6px);opacity:0}}
+</style>
+<section id="top"><div class="stage">
+<p class="avail"><i></i><span>Moving to Utrecht, Feb 2027</span><span>Full right to work in the Netherlands</span><span>Open to roles anywhere</span></p>
+<div id="rib" aria-hidden="true"></div>
+<div class="hl" id="hl"><h1 class="serif"><span><span class="w">I</span> <span class="w">bring</span> <span class="w">the</span> <span class="w">right</span> <em class="w">brands</em></span>
+<span class="gap"><span>Growth marketer &amp; founder.<br>Paid ads, analytics, SEO and brand.</span></span>
+<span><span class="w">to</span> <span class="w">the</span> <span class="w">right</span> <span class="w">people.</span></span></h1>
+<div class="hcta"><p>Growth marketer looking for a full-time role, anywhere in the world.</p><div><a class="btn" href="mailto:roshini@suppliable.in">Email me</a><a class="btn ghost" href="#work">See the work</a></div></div></div>
+<div class="hint mono"><span>Scroll to explore</span><i></i></div>
+</div></section>
+
+<style>
+.pc{transition:transform .9s cubic-bezier(.16,1,.3,1),filter .6s}
+</style>
+<style>
+#brief{position:relative;padding:clamp(90px,12vw,150px) 0 clamp(80px,10vw,130px);text-align:center;overflow:hidden}
+#brief h2{font-size:clamp(46px,6.4vw,96px);margin:0 auto;padding:0 var(--pad)}
+.row{position:relative;height:clamp(150px,16vw,220px);margin:clamp(30px,4vw,50px) 0;perspective:1200px}
+.row .cd{width:clamp(150px,15vw,220px)}
+#brief p{max-width:30em;margin:0 auto;color:#4a4843;padding:0 var(--pad)}
+.ask{display:flex;align-items:center;gap:10px;max-width:440px;margin:24px auto 0;background:#151518;color:#fff;border-radius:12px;padding:8px 8px 8px 14px;box-shadow:0 20px 40px -20px rgba(0,0,0,.6)}
+.ask svg{width:14px;flex:none}
+.ask input{flex:1;background:none;border:0;color:#fff;font:14px Inter;outline:none;min-height:34px}
+.ask input::placeholder{color:#8b8a90}
+.ask button{width:34px;height:34px;border-radius:9px;border:0;background:#fff;color:#151518;font-size:16px;flex:none}
+#askout{min-height:1.5em;margin-top:14px;font-size:14px;color:var(--acc)}
+</style>
+<section id="brief">
+<p class="mono" style="color:var(--mute);margin-bottom:18px">How I work</p>
+<h2 class="serif">Built on people.<br><em>Analysed</em> by the numbers.</h2>
+<div class="row" id="row" aria-hidden="true"></div>
+<p>You bring the brand. I bring the research, the creative and the tracking, then steer every campaign until it lands exactly where your customers are.</p>
+<form class="ask" id="ask"><svg viewBox="0 0 16 16"><path d="M3 13 9 3l4 2-6 10z" fill="#fff"/></svg><input id="askin" placeholder="An app launch" aria-label="What are you launching?"><button aria-label="Send">→</button></form>
+<p id="askout" aria-live="polite"></p>
+</section>
+
+<style>
+#kit,#dash,#tests,#play,#calc,#ideas,#about{content-visibility:auto;contain-intrinsic-size:auto 1400px}
+#kit{padding:clamp(70px,9vw,120px) var(--pad);background:var(--night);color:#fff}
+.kw{max-width:1240px;margin:0 auto}
+.kw .dsh p{color:#a9a8b0}
+.kg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:#24242e;border:1px solid #24242e;border-radius:14px;overflow:hidden}
+.kc{background:#111118;padding:24px 24px 22px;display:flex;flex-direction:column;gap:14px}
+.kc h3{font:400 30px/1 'Instrument Serif',serif;margin:0}
+.kc ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.kc li{font-size:14.5px;padding:8px 13px;border-radius:99px;background:#1d1d28;border:1px solid #2e2e3c;line-height:1.2}
+.kc li.k{background:var(--acc);border-color:var(--acc)}
+.kc p{margin:auto 0 0;font-size:13px;line-height:1.5;color:#a9a8b0}
+.kc p b{color:#fff;font-weight:500}
+@media(max-width:980px){.kg{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.kg{grid-template-columns:1fr}.kc{padding:20px}}
+</style>
+<section id="kit"><div class="kw">
+<div class="dsh"><h2>My toolkit.</h2><p>What I use every week, and what I've done with it. The highlighted tools are the ones I'm strongest in.</p></div>
+<div class="kg">
+<div class="kc"><h3>Paid media</h3><ul><li class="k">Google Ads</li><li>App campaigns</li><li>Performance Max</li><li>Shopping campaigns</li><li>Google Merchant Center</li><li class="k">Meta Ads Manager</li><li>Instagram &amp; Facebook ads</li><li class="k">LinkedIn Ads</li><li>Geo-targeting</li><li>Budget pacing</li></ul><p><b>6,680 installs</b> across Google and Meta on about $880.</p></div>
+<div class="kc"><h3>Analytics &amp; tracking</h3><ul><li class="k">Google Analytics 4</li><li class="k">Firebase</li><li>Google Tag Manager</li><li>Event design</li><li>Funnels &amp; cohorts</li><li>Google Ads ↔ GA4 link</li><li>UTM tagging</li><li>Source &amp; QR tracking</li></ul><p><b>50+ app events</b> planned and tracked, from first open to repeat order.</p></div>
+<div class="kc"><h3>AI &amp; automation</h3><ul><li class="k">Claude</li><li>MCP connectors</li><li>Slack reporting</li><li>AI image tools</li></ul><p>A <b>daily KPI report</b> that pulls GA4 and Meta into Slack every morning.</p></div>
+<div class="kc"><h3>SEO &amp; web</h3><ul><li class="k">Google Search Console</li><li>On-page SEO</li><li>Landing pages</li><li>Websites built with Claude</li><li>Wix</li><li>No-code site builders</li></ul><p><b>5 live websites</b> built with Claude, Wix and no-code tools, including suppliable.in.</p></div>
+<div class="kc"><h3>Creative</h3><ul><li class="k">Ad creative</li><li>Statics, stories &amp; Reels</li><li>Copywriting</li><li>Brand identity</li><li>Packaging &amp; print</li></ul><p><b>5 brand identities</b>, plus the ads and social for each.</p></div>
+<div class="kc"><h3>Business</h3><ul><li class="k">Unit economics</li><li>Pricing</li><li>Field sales</li><li>Customer research</li><li>Google Sheets &amp; Excel</li></ul><p>Four years running a company: <b>growth, product and operations</b>.</p></div>
+</div></div></section>
+
+<style>
+#dash{padding:clamp(80px,10vw,130px) var(--pad);background:var(--bg)}
+.dsw{max-width:1240px;margin:0 auto;--s1:#3b3df0;--s2:#f47230;--s3:#00b894;--s0:#b9b7b0;--panel:#fff}
+.dsh{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:28px}
+.dsh h2{font:400 clamp(40px,5.4vw,76px)/.98 'Instrument Serif',serif;letter-spacing:-.02em;margin:0}
+.dsh p{margin:0;color:var(--mute);font-size:14px;max-width:34em;line-height:1.5}
+.kp{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:12px;overflow:hidden;margin-bottom:14px}
+.kp div{background:var(--panel);padding:18px 18px 16px}.kp b{display:block;font:400 clamp(30px,3vw,44px)/1 'Instrument Serif',serif;font-variant-numeric:tabular-nums}.kp span{display:block;font-size:12px;color:var(--mute);margin-top:8px;line-height:1.35}
+.dg{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:14px}
+.pn{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:20px 22px 18px;position:relative;min-width:0}
+.pn h3{font:500 15px/1.3 Inter,sans-serif;margin:0}.pn .sub{font-size:12px;color:var(--mute);margin:4px 0 16px;line-height:1.45}
+.c8{grid-column:span 8}.c4{grid-column:span 4}.c6{grid-column:span 6}
+.lg{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:12px;color:var(--mute);margin:-4px 0 14px}.lg i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.vc{position:relative;height:250px;}#ch1 .vc{height:300px}.vc{display:grid;grid-template-columns:44px 1fr}
+.ya{position:relative;font-size:11px;color:var(--mute);font-variant-numeric:tabular-nums}.ya span{position:absolute;right:10px;transform:translateY(50%)}
+.pl{position:relative;border-bottom:1px solid #bdbbb4}
+.gl{position:absolute;left:0;right:0;border-top:1px solid #eeede9}
+.cols{position:absolute;inset:0;display:flex;justify-content:space-around;align-items:flex-end;padding:0 2%}
+.col{position:relative;width:clamp(16px,6%,44px);height:100%;display:flex;flex-direction:column-reverse;gap:2px;cursor:default}
+.col .sg{border-radius:0;transform-origin:bottom;transform:scaleY(var(--k,1));transition:transform 1s var(--o)}
+.col .sg.tp{border-radius:4px 4px 0 0}
+.col .tl{position:absolute;left:50%;transform:translate(-50%,-6px);font-size:11px;color:var(--ink);white-space:nowrap;font-variant-numeric:tabular-nums}
+.xa{display:flex;justify-content:space-around;padding:8px 2% 0;margin-left:44px;font-size:11px;color:var(--mute)}.xa span{width:clamp(16px,6%,44px);text-align:center;white-space:nowrap}
+.hb{display:grid;gap:10px}.hb>div{display:grid;grid-template-columns:118px minmax(0,1fr) 92px;gap:12px;align-items:center;font-size:13px;cursor:default}
+.hb i{height:10px;border-radius:0 4px 4px 0;background:#f0efeb;position:relative;overflow:hidden}.hb i b{position:absolute;left:0;top:0;bottom:0;border-radius:0 4px 4px 0;background:var(--c,var(--s1));transform-origin:left;transform:scaleX(var(--k,1));transition:transform 1.1s var(--o)}
+.hb span:last-child{text-align:right;color:var(--mute);font-variant-numeric:tabular-nums;font-size:12px}
+.fn{display:grid;gap:6px}.fn .st{display:grid;grid-template-columns:minmax(0,1fr) 64px;gap:12px;align-items:center}
+.fn .bar{height:34px;border-radius:6px;background:var(--s1);display:flex;align-items:center;padding:0 10px;color:#fff;font-size:12px;white-space:nowrap;transform-origin:left;transform:scaleX(var(--k,1));transition:transform 1.1s var(--o);min-width:max-content}
+.fn .st b{font:400 22px/1 'Instrument Serif',serif;text-align:right;font-variant-numeric:tabular-nums}
+.fn .cv{font-size:11px;color:var(--mute);padding-left:10px}
+.fn .cv.bad{color:#c2410c}
+.tip{position:fixed;z-index:9999;pointer-events:none;background:#141414;color:#fff;font-size:12px;line-height:1.5;padding:8px 10px;border-radius:8px;opacity:0;transition:opacity .15s;max-width:220px}.tip b{font-weight:600}
+.vz{max-width:none;margin:0}.dsw.pre .sg,.dsw.pre .hb b,.dsw.pre .fn .bar{--k:0}
+.tv{margin-top:14px;font-size:12px;color:var(--mute)}.tv summary{cursor:pointer}.tv table{border-collapse:collapse;margin-top:8px;font-variant-numeric:tabular-nums}.tv td,.tv th{padding:4px 10px 4px 0;text-align:right;border-bottom:1px solid #eeede9;font-weight:400}.tv td:first-child,.tv th:first-child{text-align:left}
+@media(max-width:980px){.kp{grid-template-columns:repeat(3,minmax(0,1fr))}.c8,.c4,.c6{grid-column:span 12}}
+@media(max-width:560px){.kp{grid-template-columns:repeat(2,minmax(0,1fr))}.hb>div{grid-template-columns:92px minmax(0,1fr) 78px;gap:8px}.vc{height:210px;grid-template-columns:36px 1fr}.xa{margin-left:36px}.col .tl{display:none}.pn{padding:18px 16px}}
+@media(prefers-reduced-motion:reduce){.col .sg,.hb b,.fn .bar{transition:none}}
+</style>
+<section id="dash">
+<div class="dsw pre" id="dsw">
+<div class="dsh"><h2>The numbers I watch.</h2><p>Real data from the Suppliable Android app, which I tracked end to end. GA4, 1 June – 13 December 2026. December runs to the 13th.</p></div>
+<div class="kp" id="kp"></div>
+<div class="dg">
+<div class="pn c8"><h3>New users by channel, each month</h3><p class="sub">Paid acquisition shows clearly: installs peaked at 1,681 in July and fell when campaigns paused.</p><div class="lg" id="lg1"></div><div id="ch1"></div></div>
+<div class="pn c4"><h3>App funnel</h3><p class="sub">Users reaching each step. The biggest drop is before anyone sees a product.</p><div class="fn" id="fn"></div><p class="sub" style="margin:14px 0 0;color:var(--ink)"><b style="font-weight:500">What I did about it:</b> narrowed targeting to the delivery area. The out-of-area share fell from 93% in June to 74% in December.</p></div>
+<div class="pn c6"><h3>Installs that reached the cart</h3><p class="sub">Google sent the most installs. Meta sent the ones that shopped. So I wound Google down in October: installs fell 63%, but buyers hit their best month of the year.</p><div class="hb" id="hb1"></div><p class="sub" style="margin:18px 0 10px">Uninstalled within the period</p><div class="hb" id="hb2"></div></div>
+<div class="pn c6"><h3>Revenue by month</h3><p class="sub">$9,959 from 265 orders. Revenue peaked in September, after the July–August acquisition push.</p><div id="ch2"></div></div>
+<div class="pn c6"><h3>Revenue by category</h3><p class="sub">Cement drives almost half of what people buy.</p><div class="hb" id="hb3"></div></div>
+<div class="pn c6"><h3>Where users are</h3><p class="sub">Targeting matched the city: Chennai is the market by a wide margin.</p><div class="hb" id="hb4"></div></div>
+</div>
+</div>
+<div class="tip" id="tip" role="tooltip"></div>
+</section>
+<script>
+(()=>{const $=s=>document.querySelector(s),still=matchMedia("(prefers-reduced-motion: reduce)").matches,tip=$("#tip"),f=n=>n.toLocaleString("en-US");
+const KP=[[4985,"","app installs tracked"],[265,"","orders"],[48,"","buyers"],[9959,"$","in-app revenue"],[37.6,"$","average order"],[5.5,"","orders per buyer"]];
+$("#kp").innerHTML=KP.map(k=>`<div><b data-v="${k[0]}" data-p="${k[1]}">${k[1]}${k[0]%1?k[0].toFixed(k[0]<10?1:2):f(k[0])}</b><span>${k[2]}</span></div>`).join("");
+const S=[["Google Ads","var(--s1)"],["Meta (Instagram + Facebook)","var(--s2)"],["Play Store organic","var(--s3)"],["Direct, WhatsApp, sales QR","var(--s0)"]];
+const M=["Jun","Jul","Aug","Sep","Oct","Nov","Dec*"],U=[[297,127,83,143],[903,581,109,88],[668,274,81,141],[287,235,61,175],[52,2,62,164],[3,141,99,126],[0,1,40,39]];
+$("#lg1").innerHTML=S.map(s=>`<span><i style="background:${s[1]}"></i>${s[0]}</span>`).join("");
+function cols(el,data,max,ticks,fmt,seg,tipf,label){el.innerHTML=`<div class="vc" role="img" aria-label="${label}"><div class="ya">${ticks.map(t=>`<span style="bottom:${t/max*100}%">${fmt(t)}</span>`).join("")}</div><div class="pl">${ticks.map(t=>`<div class="gl" style="bottom:${t/max*100}%"></div>`).join("")}<div class="cols">${data.map((d,i)=>{const tot=d.reduce((a,b)=>a+b,0);return `<div class="col" data-i="${i}" tabindex="0">${d.map((v,k)=>v?`<div class="sg${d.slice(k+1).some(x=>x)?"":" tp"}" style="height:calc(${v/max*100}% - 2px);background:${seg(k)}"></div>`:"").join("")}${d.lbl?`<span class="tl" style="bottom:${tot/max*100}%">${d.lbl}</span>`:""}</div>`}).join("")}</div></div></div><div class="xa">${M.map(m=>`<span>${m}</span>`).join("")}</div>`;
+ el.querySelectorAll(".col").forEach(c=>{const sh=e=>{tip.innerHTML=tipf(+c.dataset.i);tip.style.opacity=1;const r=c.getBoundingClientRect();tip.style.left=Math.min(innerWidth-230,r.left+r.width+10)+"px";tip.style.top=Math.max(8,r.top+r.height*.3)+"px"};c.onmouseenter=sh;c.onfocus=sh;c.onmouseleave=c.onblur=()=>tip.style.opacity=0})}
+const U2=U.map(d=>{const a=d.slice();if(d===U[1])a.lbl="1,681";return a});
+cols($("#ch1"),U2,1800,[0,600,1200,1800],f,k=>S[k][1],i=>`<b>${M[i].replace("*","")} 2026</b>${U[i].map((v,k)=>`<br>${S[k][0]}: ${f(v)}`).join("")}<br>Total: ${f(U[i].reduce((a,b)=>a+b,0))}`,"New users by channel per month, June to December 2026");
+const R=[1149,1217,1763,2518,1875,1020,417],O=[87,26,43,37,41,24,7],AU=[787,1969,1569,1434,784,765,314],BU=[11,13,15,11,18,13,6];
+cols($("#ch2"),R.map((v,i)=>{const a=[v];if(i==3)a.lbl="$2,518";return a}),3000,[0,1000,2000,3000],v=>"$"+(v?v/1000+"k":0),()=>"var(--s1)",i=>`<b>${M[i].replace("*","")} 2026</b><br>Revenue: $${f(R[i])}<br>Orders: ${O[i]}`,"In-app revenue by month");
+const FN=[["Installed",4985],["Set a location",1803],["Viewed a product",1145],["Added to cart",791],["Began checkout",220],["Purchased",48]];
+$("#fn").innerHTML=FN.map((s,i)=>`${i?`<div class="cv${i==1?" bad":""}">↓ ${Math.round(s[1]/FN[i-1][1]*100)}% continue${i==1?" · 86% of those were outside the delivery area":""}</div>`:""}<div class="st"><div class="bar" style="width:${Math.max(s[1]/4985*100,1)}%;background:${i==5?"#141414":"var(--s1)"}">${s[0]}</div><b>${f(s[1])}</b></div>`).join("");
+function hb(el,rows,max,tipf){el.innerHTML=rows.map((r,i)=>`<div tabindex="0" data-i="${i}"><span>${r[0]}</span><i><b style="width:${r[1]/max*100}%;--c:${r[3]||"var(--s1)"}"></b></i><span>${r[2]}</span></div>`).join("");
+ if(tipf)el.querySelectorAll("[data-i]").forEach(d=>{const sh=()=>{tip.innerHTML=tipf(+d.dataset.i);tip.style.opacity=1;const r=d.getBoundingClientRect();tip.style.left=Math.min(innerWidth-230,r.left+r.width*.45)+"px";tip.style.top=(r.top-58)+"px"};d.onmouseenter=sh;d.onfocus=sh;d.onmouseleave=d.onblur=()=>tip.style.opacity=0})}
+const CH=[["Google Ads",1.9,"41 of 2,210","var(--s1)",60],["Meta",19.6,"267 of 1,362","var(--s2)",56],["Play organic",18.0,"99 of 551","var(--s3)",35]];
+hb($("#hb1"),CH.map(c=>[c[0],c[1],c[1]+"%",c[3]]),20,i=>`<b>${CH[i][0]}</b><br>${CH[i][2]} installs added to cart`);
+hb($("#hb2"),CH.map(c=>[c[0],c[4],c[4]+"%",c[3]]),100,i=>`<b>${CH[i][0]}</b><br>${CH[i][4]}% of installs uninstalled`);
+const CA=[["Cement",4421],["Plumbing",1315],["Paint",1029],["Hardware",465],["Conduits",417],["AAC blocks",371]];
+hb($("#hb3"),CA.map(c=>[c[0],c[1],"$"+f(c[1])]),4421);
+const CI=[["Chennai",4621],["Coimbatore",383],["Bengaluru",104],["Madurai",91],["Hyderabad",54]];
+hb($("#hb4"),CI.map(c=>[c[0],c[1],f(c[1])+" users"]),4621);
+const PRE={
+ channels:el=>{el.innerHTML=`<div class="lg">${S.map(s=>`<span><i style="background:${s[1]}"></i>${s[0]}</span>`).join("")}</div><div></div>`;cols(el.lastChild,U2,1800,[0,600,1200,1800],f,k=>S[k][1],i=>`<b>${M[i].replace("*","")} 2026</b>${U[i].map((v,k)=>`<br>${S[k][0]}: ${f(v)}`).join("")}<br>Total: ${f(U[i].reduce((a,b)=>a+b,0))}`,"New users by channel per month")},
+ revenue:el=>cols(el,R.map((v,i)=>{const a=[v];if(i==3)a.lbl="$2,518";return a}),3000,[0,1000,2000,3000],v=>"$"+(v?v/1000+"k":0),()=>"var(--s1)",i=>`<b>${M[i].replace("*","")} 2026</b><br>Revenue: $${f(R[i])}<br>Orders: ${O[i]}`,"In-app revenue by month"),
+ active:el=>cols(el,AU.map((v,i)=>{const a=[v];if(i==1)a.lbl="1,969";return a}),2000,[0,500,1000,1500,2000],f,()=>"var(--s1)",i=>`<b>${M[i].replace("*","")} 2026</b><br>Active users: ${f(AU[i])}<br>Buyers: ${BU[i]}`,"Monthly active users"),
+ funnel:el=>{el.className+=" fn";el.innerHTML=$("#fn").innerHTML},
+ category:el=>{el.className+=" hb";hb(el,CA.map(c=>[c[0],c[1],"$"+f(c[1])]),4421)},
+ cities:el=>{el.className+=" hb";hb(el,CI.map(c=>[c[0],c[1],f(c[1])+" users"]),4621)}};
+window.vizFill=root=>root.querySelectorAll("[data-viz]").forEach(el=>{try{PRE[el.dataset.viz](el)}catch(e){}});
+document.body.appendChild(tip);
+const w=$("#dsw");function go(){w.classList.remove("pre");if(still)return;w.querySelectorAll(".kp b").forEach(b=>{const v=+b.dataset.v,p=b.dataset.p,t0=performance.now();(function st(t){const k=Math.min(1,(t-t0)/1200),e=1-Math.pow(1-k,3),x=v*e;b.textContent=p+(v%1?x.toFixed(v<10?1:2):f(Math.round(x)));if(k<1)requestAnimationFrame(st)})(t0)})}
+if(still||!("IntersectionObserver" in window))go();else new IntersectionObserver((es,o)=>{if(es.some(e=>e.isIntersecting)){go();o.disconnect()}},{threshold:.15}).observe(w);
+})();
+</script>
+<style>
+#tests{padding:0 var(--pad) clamp(90px,11vw,140px);background:var(--bg)}
+.tl{display:grid;gap:14px}
+.tc{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr) minmax(0,1fr);gap:0;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.tc>div{padding:20px 22px;border-left:1px solid var(--line)}.tc>div:first-child{border-left:0}
+.tc .lab{font-size:11px;color:var(--mute);margin:0 0 6px;display:block}
+.tc h3{font:400 26px/1.1 'Instrument Serif',serif;margin:8px 0 10px}
+.tc p{margin:0;font-size:13.5px;line-height:1.55}
+.tc .big{font:400 clamp(34px,3.4vw,46px)/1 'Instrument Serif',serif;display:block;margin:2px 0 6px;font-variant-numeric:tabular-nums}
+.tc .after .big{color:var(--acc)}
+.st{display:inline-flex;align-items:center;gap:6px;font-size:11.5px;padding:4px 10px;border-radius:99px;border:1px solid var(--line)}
+.st.ok{background:#eafaf1;border-color:#bfe9d2;color:#0f6b3c}.st.lr{background:#eef0ff;border-color:#cfd3ff;color:#2a2cc0}.st.pl{background:#f4f3ef;color:var(--mute)}
+.spk{display:flex;align-items:flex-end;gap:4px;height:54px;margin:10px 0 4px}.spk i{flex:1;background:#d9d8f9;border-radius:3px 3px 0 0;position:relative}.spk i.h{background:var(--acc)}
+.spl{display:flex;gap:4px;font-size:10px;color:var(--mute)}.spl span{flex:1;text-align:center}
+.tq{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.tq>div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px 20px;font-size:13.5px;line-height:1.55}.tq b{display:block;font-weight:500;margin:10px 0 4px}.tq span{color:var(--mute)}
+@media(max-width:900px){.tc{grid-template-columns:1fr}.tc>div{border-left:0;border-top:1px solid var(--line)}.tc>div:first-child{border-top:0}.tq{grid-template-columns:1fr}}
+</style>
+<section id="tests"><div class="dsw" style="max-width:1240px;margin:0 auto">
+<div class="dsh"><h2>What I tested.</h2><p>My weakest numbers, and what I changed because of them. Every figure comes from GA4: the Suppliable app, and qualiyoo.com.</p></div>
+<div class="tl">
+<div class="tc"><div><span class="st ok">Acted on</span><h3>Cheap installs aren't cheap customers</h3><p><span class="lab">Hypothesis</span>Google App campaigns at $0.10 per install were our most efficient channel.</p></div>
+<div><span class="lab">What the data said</span><span class="big">60%</span><p>of Google installs uninstalled, and only 1.9% reached the cart. Meta installs reached the cart 19.6% of the time.</p></div>
+<div class="after"><span class="lab">What I changed, and what happened</span><span class="big">18 buyers</span><p>I stopped judging channels by cost per install and wound Google down in October. Installs fell 63% that month, but buyers hit their highest month of the year and revenue held at $1,875.</p></div></div>
+<div class="tc"><div><span class="st ok">Acted on</span><h3>Target the delivery map, not the city</h3><p><span class="lab">Hypothesis</span>Targeting "Chennai" would reach people we could deliver to.</p></div>
+<div><span class="lab">What the data said</span><span class="big">86%</span><p>of people who set a location were outside our delivery area. City-level targeting was far wider than our stock points.</p></div>
+<div class="after"><span class="lab">What I changed, and what happened</span><span class="big">93% → 74%</span><p>I narrowed targeting to the area we serve. The share of location-setters outside the delivery area fell from 93% in June to 75% in October and 74% in December.</p><div class="spk" aria-label="Out-of-area share by month: June 93%, July 89%, August 85%, September 82%, October 75%, November 81%, December 74%"><i style="height:82%"></i><i style="height:72%"></i><i style="height:62%"></i><i style="height:55%"></i><i class="h" style="height:38%"></i><i style="height:52%"></i><i class="h" style="height:35%"></i></div><p class="spl" style="margin:0 0 2px">Axis starts at 60%</p><div class="spl"><span>Jun</span><span>Jul</span><span>Aug</span><span>Sep</span><span>Oct</span><span>Nov</span><span>Dec</span></div></div></div>
+<div class="tc"><div><span class="st ok">Acted on</span><h3>Was the Meta traffic even real?</h3><p><span class="lab">Hypothesis</span>Qualiyoo's Meta ads were sending people to the site: GA4 showed 26 visits from Facebook in five days.</p></div>
+<div><span class="lab">What the data said</span><span class="big">0 of 26</span><p>visits came from India. They came from US, Swedish and Irish towns where Meta runs data centres, which matches Meta's link-preview crawler, not real people. None started a form.</p></div>
+<div class="after"><span class="lab">What I changed, and what happened</span><span class="big">35 of 35</span><p>tagged visits came from India once I added URL tags to the ads and sent clicks to a call-back page. 34 landed on it, engaged sessions rose from 23% to 40%, and the first lead came in on 15 December.</p></div></div>
+<div class="tc"><div><span class="st lr">Learning</span><h3>Real sites beat AI video</h3><p><span class="lab">Hypothesis</span>AI-generated video ads would let a tiny team ship more creative, faster.</p></div>
+<div><span class="lab">What the data said</span><span class="big">20.1%</span><p>The AI videos did badly: people didn't connect with them. Instagram installs from real, site-led creative went on to add to cart 20.1% of the time.</p></div>
+<div class="after"><span class="lab">What I changed, and what happened</span><span class="big">3 m 44 s</span><p>I moved to witty, real-looking creative about everyday site problems. Instagram users spent 3 minutes 44 seconds in the app on average, against 40 seconds for Google installs.</p></div></div>
+<div class="tc"><div><span class="st ok">Acted on</span><h3>1% of installs bought. The buyers kept buying.</h3><p><span class="lab">Hypothesis</span>More installs would mean more orders.</p></div>
+<div><span class="lab">What the data said</span><span class="big">1%</span><p>48 of 4,985 installs became buyers. But those 48 placed 265 orders between them: the business ran on repeat customers.</p></div>
+<div class="after"><span class="lab">What I changed, and what happened</span><span class="big">5.5 orders</span><p>per buyer. I added push notifications to bring people back: 885 users received them and 224 opened one. Next I'd build remarketing audiences from the 791 people who added to cart.</p></div></div>
+</div>
+<h3 style="font:500 15px Inter,sans-serif;margin:34px 0 12px">Tests I'd run next</h3>
+<div class="tq"><div><span class="st pl">Planned</span><b>Location first</b><span>Ask for location on the first screen and show the delivery zone before browsing. Two thirds of installers never set one.</span></div><div><span class="st pl">Planned</span><b>WhatsApp login fallback</b><span>338 OTP attempts failed. A WhatsApp or Truecaller fallback should recover sign-ups.</span></div><div><span class="st pl">Planned</span><b>Stock what people search for</b><span>343 people searched and found nothing, and 264 tapped "notify me". That's a ready-made list of products to add.</span></div></div>
+</div></section>
+
+<style>
+#play{padding:0 var(--pad) clamp(90px,11vw,140px);background:var(--bg)}
+.pb{max-width:1240px;margin:0 auto}
+.cert{display:flex;flex-wrap:wrap;gap:8px;margin:-6px 0 20px}.cert a.cpill{font-size:12px;border:1px solid var(--line);background:#fff;border-radius:99px;padding:6px 12px;color:var(--ink);text-decoration:underline;text-underline-offset:3px}.cert span{font-size:12px;border:1px solid var(--line);background:#fff;border-radius:99px;padding:6px 12px}
+.tabs{display:inline-flex;gap:4px;padding:4px;border-radius:99px;background:#dcdad4;margin-bottom:16px}.tabs button{border:0;background:transparent;border-radius:99px;padding:9px 18px;font:500 14px Inter,sans-serif;color:var(--ink);cursor:pointer;min-height:40px}.tabs button[aria-selected=true]{background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.08)}
+.calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:28px;align-items:center}
+.calc label{font-size:13px;color:var(--mute);display:flex;justify-content:space-between;margin-top:6px}.calc label b{color:var(--ink);font-weight:500}
+.calc input[type=range]{width:100%;accent-color:var(--acc);margin:10px 0 8px;height:28px}
+.be{font:400 clamp(60px,8vw,100px)/.9 'Instrument Serif',serif;letter-spacing:-.02em;margin:10px 0 6px}.be small{font:400 14px Inter,sans-serif;color:var(--mute);margin-left:6px;letter-spacing:0}
+.rmeta{font-size:13px;color:var(--mute);line-height:1.5;margin:0}
+.rsc{display:grid;gap:8px}.rsc div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 14px;border:1px solid var(--line);border-radius:8px;padding:12px 14px;font-size:13px;line-height:1.45}.rsc b{font-weight:500}.rsc em{font-style:normal;font:400 26px/1 'Instrument Serif',serif;grid-row:span 2;align-self:center;font-variant-numeric:tabular-nums}.rsc span{color:var(--mute)}
+.verdict{border-radius:10px;padding:16px 18px;font-size:14px;line-height:1.5}.verdict b{display:block;font-size:16px;margin-bottom:4px}.v-ok{background:#eafaf1;color:#0f5132}.v-mid{background:#fff6e0;color:#6b4a00}.v-bad{background:#fdecea;color:#7a1d12}
+.calls{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.call{background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px 20px 18px;display:flex;flex-direction:column;gap:10px}
+.call .n{font:400 clamp(36px,3.6vw,48px)/1 'Instrument Serif',serif;color:var(--acc);font-variant-numeric:tabular-nums}
+.call h4{font:500 15px/1.35 Inter,sans-serif;margin:0}.call p{margin:0;font-size:13.5px;line-height:1.55}.call p.nx{color:var(--mute);border-top:1px solid #eeede9;padding-top:10px;margin-top:auto}.call p b{font-weight:500;color:var(--ink)}
+.setup{list-style:none;margin:0;padding:0;counter-reset:s;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}.setup li{counter-increment:s;background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px;font-size:13px;line-height:1.5}.setup li::before{content:counter(s);display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--acc);color:#fff;font-size:12px;margin-bottom:10px}.setup b{display:block;font-weight:500;margin-bottom:4px}
+.ph{font:500 15px Inter,sans-serif;margin:30px 0 12px}
+@media(max-width:980px){.calc{grid-template-columns:1fr}.calls{grid-template-columns:1fr}.setup{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.setup{grid-template-columns:1fr}}
+</style>
+<section id="play"><div class="pb dsw">
+<div class="dsh"><h2>How I run paid media.</h2><p>The calculators I use before spending a dollar, and the calls I made on my own Google and Meta campaigns.</p></div>
+<div class="cert"><span>Google Ads Search certified · Dec 2026</span><a class="cpill" href="#certs">Google Digital Marketing &amp; E-commerce · 6 courses</a><span>LinkedIn Content &amp; Creative Design</span></div>
+<div class="tabs" role="tablist" aria-label="Platform"><button role="tab" id="tg" aria-selected="true" aria-controls="pg">Google Ads</button><button role="tab" id="tm" aria-selected="false" aria-controls="pm" tabindex="-1">Meta Ads</button></div>
+
+<div role="tabpanel" id="pg" aria-labelledby="tg">
+<div class="pn"><h3>Break-even ROAS calculator</h3><p class="sub">Before I set a Target ROAS, I work out the floor: 1 ÷ profit margin. Move the slider to your margin.</p>
+<div class="calc"><div><label for="mg">Profit margin <b id="mgv">20%</b></label><input type="range" id="mg" min="5" max="80" step="1" value="20"><div class="be" id="beo">5.0×<small>break-even ROAS</small></div><p class="rmeta" id="bet">Every $1 in ads has to bring in $5.00 in sales just to break even.</p></div>
+<div><p class="sub" style="margin:0 0 8px">Example targets at this margin</p><div class="rsc" id="rsc"></div></div></div></div>
+<p class="ph">Calls I made on my own Google campaigns</p>
+<div class="calls">
+<div class="call"><span class="n">$0.10</span><h4>Cheap installs that didn't stay</h4><p>Our Google App campaign brought installs for 10 cents each. GA4 showed 60% were uninstalled and only 1.9% reached the cart.</p><p><b>My call:</b> stop judging Google by cost per install, and wind it down in October.</p><p class="nx">Next time: optimise the campaign to add to cart or purchase, not installs.</p></div>
+<div class="call"><span class="n">5,230 vs 2,210</span><h4>Two tools, two answers</h4><p>I linked Google Ads to GA4 in June 2026. Google Ads counted 5,230 installs; GA4 saw 2,210 first opens from Google.</p><p><b>My call:</b> report on what GA4 sees happening in the app, not on platform-reported installs.</p><p class="nx">Next time: import ad costs into GA4 from day one, so cost per cart and per order sit in one place.</p></div>
+<div class="call"><span class="n">10 km</span><h4>A radius around the city, not the stock</h4><p>The campaign targeted 10 km around Chennai. 79% of Google installs were in Chennai, but many were still outside the area we could deliver to in 60 minutes.</p><p><b>My call:</b> narrow targeting to the serviceable area.</p><p class="nx">Next time: one radius per stock point, matched to the delivery map.</p></div>
+</div>
+<p class="ph">How I set up a Google account</p>
+<ol class="setup"><li><b>Define the goal</b>Online sales, app orders, qualified leads or profit: the bidder chases whatever you give it.</li><li><b>Measure it</b>Link Google Ads and GA4, and check that the conversion I'm optimising to is the one the business cares about.</li><li><b>Start simple</b>Maximize conversions while the account learns what a conversion costs.</li><li><b>Then set a target</b>Target CPA or ROAS once Search has at least 15 conversions in 30 days, starting just below the historical average.</li><li><b>Judge it slowly</b>Over at least 50 conversions, usually a month, without hard bid caps.</li></ol>
+</div>
+
+<div role="tabpanel" id="pm" aria-labelledby="tm" hidden>
+<div class="pn"><h3>Learning-phase calculator</h3><p class="sub">Meta needs about 50 optimisation events in 7 days for an ad set to leave the learning phase. Check whether your budget can get there.</p>
+<div class="calc"><div><label for="lb">Daily budget per ad set <b id="lbv">$15</b></label><input type="range" id="lb" min="5" max="200" step="5" value="15"><label for="lc">Cost per optimisation event <b id="lcv">$2.00</b></label><input type="range" id="lc" min="0.5" max="50" step="0.5" value="2"><div class="be" id="lo">53<small>events a week</small></div><p class="rmeta" id="lt">You need about $14 a day to reach 50.</p></div>
+<div class="verdict" id="lv"></div></div></div>
+<p class="ph">Calls I made on my own Meta campaigns</p>
+<div class="calls">
+<div class="call"><span class="n">10×</span><h4>Paying more per install, for installs that shopped</h4><p>Meta installs cost about $0.25, two and a half times Google's. But a Meta install was about ten times as likely to reach the cart (19.6% vs 1.9%).</p><p><b>My call:</b> move budget to Meta. It ran June to September and again from November.</p><p class="nx">Next time: compare channels on cost per add to cart from the start.</p></div>
+<div class="call"><span class="n">20.1%</span><h4>Real sites over AI video</h4><p>AI-generated videos did badly. Stories and feed ads with real, site-led creative did much better: 20.1% of Instagram installs added to cart.</p><p><b>My call:</b> make every ad look like a real Chennai site problem, solved in 60 minutes.</p><p class="nx">Next time: run 3 to 5 creative concepts per ad set and refresh before fatigue sets in.</p></div>
+<div class="call"><span class="n">68%</span><h4>Engaged users we couldn't serve</h4><p>68% of Meta installs hit the "unserviceable location" message. The people were interested, just in the wrong place.</p><p><b>My call:</b> tighten the location targeting to the area we deliver to.</p><p class="nx">Next time: a tight radius around each stock point, excluding out-of-area users.</p></div>
+</div>
+<p class="ph">How I set up a Meta account</p>
+<ol class="setup"><li><b>Objective by outcome</b>App promotion for installs, Sales for purchases, Leads for B2B quotes.</li><li><b>Clean signals</b>The SDK or Pixel plus the Conversions API, so events still arrive despite browser and iOS limits.</li><li><b>Broad audience, tight location</b>Let Advantage+ audience find people, but only inside the area you can serve.</li><li><b>Feed it creative</b>3 to 5 different concepts per ad set, built for 9:16 Reels and Stories first.</li><li><b>Leave learning alone</b>Big edits restart the learning phase. Refresh creative when frequency climbs and click-through drops.</li></ol>
+</div>
+</div></section>
+<script>
+(()=>{const $=i=>document.getElementById(i),f=x=>x.toFixed(x<10?1:0);
+const m=$("mg");function up(){const p=+m.value,be=100/p;$("mgv").textContent=p+"%";$("beo").innerHTML=`${f(be)}×<small>break-even ROAS</small>`;$("bet").textContent=`Every $1 in ads has to bring in $${be.toFixed(2)} in sales just to break even.`;
+ $("rsc").innerHTML=[["Market share","Target close to break-even to win volume and customers.",be*1.05],["Profit","Target comfortably above break-even.",be*1.4],["Clearing stock or building a pipeline","Go below break-even for a while to move volume faster.",be*.85]].map(r=>`<div><b>${r[0]}</b><em>${f(r[2])}×</em><span>${r[1]}</span></div>`).join("")}
+m.addEventListener("input",up);up();
+const lb=$("lb"),lc=$("lc");function lu(){const b=+lb.value,c=+lc.value,ev=Math.round(b*7/c),need=Math.ceil(50*c/7);$("lbv").textContent="$"+b;$("lcv").textContent="$"+c.toFixed(2);$("lo").innerHTML=`${ev}<small>events a week</small>`;$("lt").textContent=`You need about $${need} a day per ad set to reach 50.`;
+ const v=$("lv");if(ev>=50){v.className="verdict v-ok";v.innerHTML="<b>Enough to leave learning.</b>Keep edits small and let it settle for a week before judging it."}else if(ev>=25){v.className="verdict v-mid";v.innerHTML="<b>Borderline.</b>Merge ad sets so the budget isn't split, or raise the daily budget towards $"+need+"."}else{v.className="verdict v-bad";v.innerHTML="<b>Too few events to learn.</b>Optimise for an earlier step, like add to cart instead of purchase, or combine ad sets."}}
+lb.addEventListener("input",lu);lc.addEventListener("input",lu);lu();
+const tabs=[$("tg"),$("tm")],pans=[$("pg"),$("pm")];function sel(k){tabs.forEach((t,i)=>{t.setAttribute("aria-selected",i==k);t.tabIndex=i==k?0:-1;pans[i].hidden=i!=k})}
+tabs.forEach((t,i)=>{t.onclick=()=>sel(i);t.onkeydown=e=>{if(e.key=="ArrowRight"||e.key=="ArrowLeft"){const k=(i+1)%2;sel(k);tabs[k].focus()}}});})();
+</script>
+<style>
+#calc{padding:0 var(--pad) clamp(90px,11vw,140px);background:var(--bg)}
+.cw{max-width:1240px;margin:0 auto}
+.cbox{display:grid;grid-template-columns:260px minmax(0,1fr);background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.clist{border-right:1px solid var(--line);padding:10px;display:flex;flex-direction:column;gap:2px;background:#faf9f6}
+.clist button{all:unset;cursor:pointer;padding:11px 14px;border-radius:9px;font-size:14px;line-height:1.3;display:block}
+.clist button small{display:block;font-size:12px;color:var(--mute);margin-top:2px}
+.clist button[aria-selected=true]{background:var(--acc);color:#fff}.clist button[aria-selected=true] small{color:#dcdcff}
+.clist button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.cmain{padding:26px 28px 24px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:start}
+.cmain h3{font:400 34px/1.05 'Instrument Serif',serif;margin:0 0 6px;grid-column:1/-1}
+.cmain .cdesc{font-size:14px;color:var(--mute);margin:0;line-height:1.5;grid-column:1/-1;max-width:62ch}
+.cin{display:grid;gap:14px}
+.cin label{display:grid;gap:6px;font-size:13px;color:var(--mute)}
+.cin .f{display:flex;align-items:center;border:1px solid var(--line);border-radius:9px;background:#fff;overflow:hidden}
+.cin .f span{padding:0 12px;color:var(--mute);font-size:14px;background:#f6f5f1;align-self:stretch;display:grid;place-items:center;min-width:40px}
+.cin input{border:0;outline:0;font:500 17px Inter,sans-serif;padding:12px;width:100%;min-width:0;color:var(--ink);background:transparent;font-variant-numeric:tabular-nums}
+.cin .f:focus-within{border-color:var(--acc);box-shadow:0 0 0 3px rgba(59,61,240,.15)}
+.cout{display:grid;gap:10px}
+.cres{background:#f4f4ff;border-radius:12px;padding:18px 20px}
+.cres small{display:block;font-size:12px;color:var(--mute)}
+.cres b{display:block;font:400 clamp(44px,5vw,64px)/1 'Instrument Serif',serif;color:var(--acc);margin-top:6px;font-variant-numeric:tabular-nums;word-break:break-word}
+.csub{display:grid;grid-template-columns:1fr 1fr;gap:10px}.csub div{border:1px solid var(--line);border-radius:10px;padding:12px 14px}.csub small{display:block;font-size:12px;color:var(--mute)}.csub b{font:400 26px/1.1 'Instrument Serif',serif;font-variant-numeric:tabular-nums}
+.cfml{font-size:13px;line-height:1.5;border-top:1px solid #eeede9;padding-top:12px;margin:0}.cfml{display:grid;gap:6px;justify-items:start}.cfml code{font:500 12.5px 'JetBrains Mono',monospace;background:#f6f5f1;padding:2px 6px;border-radius:5px}
+.cnote{font-size:13px;line-height:1.5;color:var(--mute);margin:0}
+@media(max-width:900px){.cbox{grid-template-columns:1fr}.clist{flex-direction:row;overflow-x:auto;border-right:0;border-bottom:1px solid var(--line);scrollbar-width:none}.clist button{white-space:nowrap;padding:9px 13px}.clist button small{display:none}.cmain{grid-template-columns:1fr;padding:22px 18px}}
+</style>
+<section id="calc"><div class="cw dsw">
+<div class="dsh"><h2>Marketing calculators.</h2><p>The formulas I use to set bids, budgets and targets. Change any number and the answer updates.</p></div>
+<div class="cbox"><div class="clist" role="tablist" aria-label="Calculators" id="clist"></div><div class="cmain" id="cmain" role="tabpanel" aria-live="polite"></div></div>
+</div></section>
+<script>
+(()=>{const L=document.getElementById("clist"),M=document.getElementById("cmain");if(!L)return;
+const usd=(x,d=2)=>isFinite(x)?"$"+x.toLocaleString("en-US",{minimumFractionDigits:d,maximumFractionDigits:d}):"—",
+pct=(x,d=1)=>isFinite(x)?(x*100).toLocaleString("en-US",{maximumFractionDigits:d})+"%":"—",
+num=(x,d=1)=>isFinite(x)?x.toLocaleString("en-US",{maximumFractionDigits:d}):"—",
+dv=(a,b)=>b>0?a/b:NaN;
+const C=[
+{id:"bid",n:"Target bid",s:"From revenue per click",d:"The highest cost per click you can pay and still hit your ROAS target.",
+ i:[["rpc","Revenue per click","$",2,.1],["roas","Target ROAS","%",160,5]],
+ o:v=>{const b=dv(v.rpc,v.roas/100);return{m:["Target bid (max CPC)",usd(b)],s:[["Revenue per $1 of ads",usd(v.roas/100)],["Room left per click",usd(v.rpc-b)]]}},
+ f:"<code>Target bid = Revenue per click ÷ Target ROAS</code>",x:"With $2 revenue per click and a 160% target: $2 ÷ 1.6 = $1.25."},
+{id:"rpc",n:"Revenue per click",s:"What each click earns",d:"The average revenue each paid click brings in. Feed it into the target bid.",
+ i:[["rev","Revenue from ads","$",4000,50],["clicks","Clicks","",2000,10]],
+ o:v=>({m:["Revenue per click",usd(dv(v.rev,v.clicks))],s:[["Per 100 clicks",usd(dv(v.rev,v.clicks)*100)],["Clicks per $1,000",num(dv(1000*v.clicks,v.rev),0)]]}),
+ f:"<code>Revenue per click = Revenue ÷ Clicks</code>"},
+{id:"roas",n:"ROAS",s:"Return on ad spend",d:"How much revenue you get back for each dollar spent on ads.",
+ i:[["rev","Revenue from ads","$",4800,50],["spend","Ad spend","$",1200,50]],
+ o:v=>{const r=dv(v.rev,v.spend);return{m:["ROAS",isFinite(r)?num(r,2)+"×":"—"],s:[["As a percentage",pct(r,0)],["Revenue per $1",usd(r)]]}},
+ f:"<code>ROAS = Revenue ÷ Ad spend</code>"},
+{id:"be",n:"Break-even ROAS",s:"The floor for profit",d:"The lowest ROAS where ads pay for themselves, based on your profit margin.",
+ i:[["m","Profit margin","%",20,1]],
+ o:v=>{const b=dv(1,v.m/100);return{m:["Break-even ROAS",isFinite(b)?num(b,2)+"×":"—"],s:[["As a percentage",pct(b,0)],["Sales needed per $1",usd(b)]]}},
+ f:"<code>Break-even ROAS = 1 ÷ Profit margin</code>",x:"At a 20% margin you need $5 in sales for every $1 in ads."},
+{id:"cpa",n:"CPA",s:"Cost per acquisition",d:"What one conversion costs you: a sale, a lead or an install.",
+ i:[["spend","Ad spend","$",1200,50],["conv","Conversions","",60,1]],
+ o:v=>({m:["Cost per acquisition",usd(dv(v.spend,v.conv))],s:[["Conversions per $100",num(dv(100*v.conv,v.spend),1)],["Conversions per $1,000",num(dv(1000*v.conv,v.spend),0)]]}),
+ f:"<code>CPA = Ad spend ÷ Conversions</code>"},
+{id:"fun",n:"Ad funnel",s:"CTR, CPC, CPM, conversion",d:"The basic health check for any campaign, from impressions down to conversions.",
+ i:[["imp","Impressions","",100000,1000],["clicks","Clicks","",2000,10],["conv","Conversions","",60,1],["spend","Ad spend","$",1200,50]],
+ o:v=>({m:["Click-through rate",pct(dv(v.clicks,v.imp),2)],s:[["Cost per click",usd(dv(v.spend,v.clicks))],["CPM (per 1,000 views)",usd(dv(v.spend*1000,v.imp))],["Conversion rate",pct(dv(v.conv,v.clicks),2)],["Cost per conversion",usd(dv(v.spend,v.conv))]]}),
+ f:"<code>CTR = Clicks ÷ Impressions</code><code>CPC = Spend ÷ Clicks</code><code>CPM = Spend ÷ Impressions × 1,000</code><code>Conversion rate = Conversions ÷ Clicks</code>"},
+{id:"ltv",n:"LTV and LTV:CAC",s:"Is the customer worth it?",d:"How much gross profit a customer brings over their lifetime, against what it costs to win them.",
+ i:[["aov","Average order value","$",40,1],["orders","Orders per customer","",5,.5],["m","Gross margin","%",25,1],["cac","Cost to acquire (CAC)","$",20,1]],
+ o:v=>{const l=v.aov*v.orders*v.m/100,r=dv(l,v.cac),pb=dv(v.cac,v.aov*v.m/100);return{m:["Lifetime value (gross profit)",usd(l)],s:[["LTV : CAC",isFinite(r)?num(r,1)+" : 1":"—"],["Orders to pay back CAC",num(pb,1)]]}},
+ f:"<code>LTV = AOV × Orders per customer × Gross margin</code><code>LTV:CAC = LTV ÷ CAC</code>",x:"A common rule of thumb is an LTV:CAC of 3 : 1 or better."},
+{id:"roi",n:"Profit ROI",s:"Return after costs",d:"What the campaign earns after product costs, compared with what you spent on ads.",
+ i:[["rev","Revenue from ads","$",4800,50],["m","Gross margin","%",30,1],["spend","Ad spend","$",1200,50]],
+ o:v=>{const p=v.rev*v.m/100-v.spend;return{m:["ROI",pct(dv(p,v.spend),0)],s:[["Gross profit after ads",usd(p)],["Gross profit before ads",usd(v.rev*v.m/100)]]}},
+ f:"<code>ROI = (Revenue × Gross margin − Ad spend) ÷ Ad spend</code>"}];
+const vals={};C.forEach(c=>{vals[c.id]={};c.i.forEach(x=>vals[c.id][x[0]]=x[3])});
+L.innerHTML=C.map((c,k)=>`<button role="tab" id="ct-${c.id}" aria-selected="${k==0}" tabindex="${k?-1:0}" data-k="${k}">${c.n}<small>${c.s}</small></button>`).join("");
+let cur=0;
+function show(k){cur=k;const c=C[k];L.querySelectorAll("button").forEach((b,j)=>{b.setAttribute("aria-selected",j==k);b.tabIndex=j==k?0:-1});
+ M.setAttribute("aria-labelledby","ct-"+c.id);
+ M.innerHTML=`<h3>${c.n}</h3><p class="cdesc">${c.d}</p><div class="cin">${c.i.map(x=>`<label>${x[1]}<span class="f">${x[2]=="$"?"<span>$</span>":""}<input type="number" inputmode="decimal" min="0" step="${x[4]}" data-key="${x[0]}" value="${vals[c.id][x[0]]}" aria-label="${x[1]}${x[2]=="%"?" in percent":x[2]=="$"?" in dollars":""}">${x[2]=="%"?"<span>%</span>":""}</span></label>`).join("")}</div><div class="cout" id="cout"></div>`;
+ M.querySelectorAll("input").forEach(inp=>inp.addEventListener("input",()=>{vals[c.id][inp.dataset.key]=parseFloat(inp.value);out()}));out()}
+function out(){const c=C[cur],v={};c.i.forEach(x=>v[x[0]]=+vals[c.id][x[0]]||0);const r=c.o(v);
+ document.getElementById("cout").innerHTML=`<div class="cres"><small>${r.m[0]}</small><b>${r.m[1]}</b></div><div class="csub">${r.s.map(s=>`<div><small>${s[0]}</small><b>${s[1]}</b></div>`).join("")}</div><p class="cfml">${c.f}</p>${c.x?`<p class="cnote">${c.x}</p>`:""}`}
+L.addEventListener("click",e=>{const b=e.target.closest("button");if(b)show(+b.dataset.k)});
+L.addEventListener("keydown",e=>{if(e.key=="ArrowDown"||e.key=="ArrowRight"||e.key=="ArrowUp"||e.key=="ArrowLeft"){e.preventDefault();const k=(cur+(e.key=="ArrowDown"||e.key=="ArrowRight"?1:C.length-1))%C.length;show(k);L.children[k].focus()}});
+show(0)})();
+</script>
+
+
+
+
+
+<style>
+#tun{height:340vh;position:relative;background:var(--night);color:#fff}
+#tun .stage{perspective:700px}
+#ring{z-index:1}.scrim{position:absolute;inset:0;z-index:4;pointer-events:none;background:linear-gradient(90deg,rgba(11,11,16,.94) 0%,rgba(11,11,16,.82) 34%,rgba(11,11,16,0) 58%)}.tt,.ts{transform:translateY(-50%) translateZ(0)}
+@media(max-width:820px){.scrim{background:linear-gradient(180deg,rgba(11,11,16,.92) 0%,rgba(11,11,16,.8) 40%,rgba(11,11,16,0) 60%)}}
+#ring{position:absolute;left:50%;top:50%;width:0;height:0;transform-style:preserve-3d}
+#ring .cd{width:clamp(150px,14vw,210px);left:0;top:0;margin:0;box-shadow:none}
+.pc{box-shadow:0 10px 24px -18px rgba(0,0,0,.45)}
+.core{position:absolute;left:50%;top:50%;width:46vmin;height:46vmin;margin:-23vmin;border-radius:50%;background:radial-gradient(circle,#6f78ff 0%,#3b3df0 45%,rgba(59,61,240,0) 70%);filter:blur(2px);will-change:transform}
+.tt{position:absolute;left:var(--pad);top:50%;transform:translateY(-50%);z-index:5;font-size:clamp(30px,3.6vw,52px);max-width:12em;margin:0;text-shadow:0 2px 30px rgba(0,0,0,.6)}
+.tt span{opacity:.25;transition:opacity .4s}.tt span.on{opacity:1}.tt span.b{color:#8a8cff}
+.ts{position:absolute;right:var(--pad);top:50%;transform:translateY(-50%);z-index:5;display:grid;gap:22px;text-align:left}
+.ts b{font:400 clamp(36px,4vw,56px)/1 'Instrument Serif',serif;display:block}
+.ts small{color:#9d9ca3}
+.fill{position:absolute;inset:0;background:radial-gradient(circle at 50% 50%,#7d86ff,#3b3df0 60%);opacity:0;z-index:6;pointer-events:none}
+@media(max-width:820px){.tt{top:24%;font-size:30px}.ts{top:auto;bottom:60px;grid-auto-flow:column;right:auto;left:var(--pad)}}
+</style>
+<section id="tun"><div class="stage">
+<div class="core" id="core"></div><div id="ring" aria-hidden="true"></div><div class="scrim" aria-hidden="true"></div>
+<p class="serif tt" id="tt"></p>
+
+<div class="fill" id="fill"></div>
+</div></section>
+
+<style>
+.blue{background:linear-gradient(180deg,#3b3df0 0%,#5a63f6 55%,#7c86ff 100%);color:#fff;position:relative}
+#work{padding:clamp(90px,10vw,130px) var(--pad) clamp(60px,8vw,100px)}
+.wh{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:26px}
+.wh h2{font-size:clamp(40px,5vw,72px);margin:0}
+.wh .btn{background:#141414}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(10px,1.4vw,18px)}.cgrid{grid-template-columns:repeat(7,minmax(0,1fr))}@media(max-width:1100px){.cgrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.gi{text-align:left;background:none;border:0;padding:0;color:#fff}
+.gi .th{position:relative;aspect-ratio:4/3;border-radius:6px;overflow:hidden;transition:transform .6s var(--o),box-shadow .6s}
+.gi:hover .th{transform:translateY(-6px);box-shadow:0 26px 40px -24px rgba(0,0,0,.6)}
+.gi .th .cd{position:static;width:100%;height:100%;box-shadow:none}
+.gi .pl{position:absolute;right:8px;bottom:8px;width:24px;height:24px;border-radius:50%;background:#141414;display:grid;place-items:center;font-size:9px}
+.gi .mt{display:flex;justify-content:space-between;gap:10px;padding:8px 2px 0;font-size:13px}
+.gi .mt .mono{color:#dfe2ff;font-size:9.5px}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="blue" id="work"><div style="max-width:1320px;margin:0 auto">
+<div class="wh"><h2 class="serif">Case studies</h2><a class="btn" href="#contact">Hire me →</a></div>
+<div class="grid" id="grid"></div>
+<div class="wh" style="margin-top:clamp(56px,7vw,90px)"><h2 class="serif" style="font-size:clamp(34px,4vw,56px)">Brand &amp; creative</h2><p style="margin:0;max-width:30em;color:#dfe2ff;font-size:14px">Identities, campaigns and websites I designed and wrote.</p></div>
+<div class="grid cgrid" id="cgrid"></div>
+</div></section>
+
+<style>
+#ideas{padding:clamp(60px,8vw,110px) var(--pad);text-align:center;overflow:hidden}
+#ideas h2{font-size:clamp(44px,6vw,90px);margin:0}
+.ii{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;max-width:1180px;margin:40px auto 0;text-align:left}
+.ic{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:10px;padding:22px;color:#fff;text-align:left;transition:background .4s}
+.ic:hover,.ic[aria-expanded=true]{background:rgba(255,255,255,.18)}
+.ic b{font:400 clamp(44px,4.6vw,64px)/.9 'Instrument Serif',serif;display:block;margin-bottom:14px}
+.ic h3{font:400 24px/1.1 'Instrument Serif',serif;margin:0 0 8px}
+.ic p{margin:0;font-size:14px;color:#e2e4ff;display:none}
+.ic[aria-expanded=true] p{display:block}
+.ic .tk{margin-top:12px;padding-top:12px;border-top:1px solid rgba(255,255,255,.25)}
+.ic .more{font-size:12px;color:#cfd3ff}
+.srcs{font-size:11px;color:#cfd3ff;margin-top:24px}
+@media(max-width:820px){.ii{grid-template-columns:1fr}}
+</style>
+<section class="blue" id="ideas" style="background:#7c86ff">
+<p class="mono" style="color:#e2e4ff">Ideas</p>
+<h2 class="serif">Why marketing <em>fascinates me.</em></h2>
+<div class="ii" id="ii"></div>
+<p class="srcs">Sources: Coca-Cola Company history pages; INTA and WIPO on Xerox and genericide; Binet and Field, The Long and the Short of It (IPA).</p>
+</section>
+
+<style>
+#about{background:linear-gradient(180deg,#7c86ff,#5a63f6);padding:clamp(60px,8vw,110px) var(--pad)}
+.ab{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);align-items:start!important;gap:clamp(30px,5vw,80px);align-items:center}
+.phw{position:sticky;top:100px;aspect-ratio:4/5;border-radius:12px;overflow:hidden;background:rgba(255,255,255,.14)}@media(max-width:820px){.phw{position:static;max-width:300px}}.phw img{width:100%;height:100%;object-fit:cover;display:block}.ab.nophoto{grid-template-columns:1fr;max-width:820px}.abh{font:500 15px/1.3 Inter,sans-serif;margin:28px 0 10px;color:#fff}.hon{margin:0;padding-left:18px;display:grid;gap:10px;line-height:1.55}.hon li::marker{color:#c9ccff}.certs ul{margin:0;padding-left:18px;display:grid;gap:6px;line-height:1.45}#about .certs a{color:#fff;text-decoration:underline;text-decoration-color:rgba(255,255,255,.5);text-underline-offset:3px}#about .certs a:hover{text-decoration-color:#fff}#about .cvn{font-size:13px;color:#c9ccff;margin:12px 0 0}
+.pf img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ab h2{font-size:clamp(40px,4.6vw,66px);margin:0 0 20px}
+.ab p{color:#eef0ff;margin:0 0 14px;font-size:16px;max-width:36em}
+.ed{display:flex;flex-wrap:wrap;gap:6px;margin-top:20px}
+.ed span{border:1px solid rgba(255,255,255,.35);border-radius:99px;padding:5px 11px;font-size:12px}
+@media(max-width:820px){.ab{grid-template-columns:1fr}.pf{max-width:320px}}
+</style>
+<section class="blue" id="about"><div class="ab" id="ab">
+<div class="phw" id="phw" hidden></div>
+<div><p class="mono" style="color:#e2e4ff">About</p><h2 class="serif">Hi, I'm <em>Roshini.</em></h2>
+<p>For the last four years I've been building Suppliable, a B2B startup that delivers building materials to construction sites in Chennai. As the founder I ran growth, product and operations, so I've set up the ads, the tracking, the creative and the customer calls myself, and lived with the results.</p>
+<p>I like marketing because it's problem-solving with a creative side, and because it's about figuring out how people think. Influencing what people see and buy is a responsibility, so I try to bring the right brands to the right customers, then check my theories against the numbers. I learnt early that marketing isn't just advertising. It's the customer's whole experience with a brand, down to how the business runs inside the office.</p>
+<h3 class="abh">The honest part</h3>
+<ul class="hon"><li>My budgets have been small, a few hundred dollars a month. I know how to make every dollar count. I haven't yet managed a large account, and I want to learn from people who have.</li><li>Not everything worked. Cheap Google installs mostly uninstalled, and most people who set a location were outside our delivery area. Those misses taught me more than the wins, and they're all in the case studies.</li><li>I'm a generalist by necessity. Paid ads and analytics are my strongest skills, and I can do brand and creative well enough to ship campaigns without waiting on anyone.</li></ul>
+<h3 class="abh">What I'm looking for</h3>
+<p>A growth, performance or paid acquisition role in a team that tests and learns fast. I'm moving to Utrecht in February 2027 with full right to work in the Netherlands, and I'm learning Dutch. I'm just as open to full-time roles elsewhere, in person or remote.</p>
+<div class="ed"><span>BSc Business Administration, University of London</span><span>Applied Psychology diploma</span><span>Utrecht University</span><span>NSRCEL, IIM Bangalore</span><span>Google Ads Search certified</span><span>LinkedIn Content &amp; Creative Design</span><span>Ik leer Nederlands</span></div><div class="certs" id="certs"><h3 class="abh">Google Digital Marketing &amp; E-commerce, Coursera · Dec 2026</h3><ul><li><a href="https://coursera.org/verify/K94IGD03YF35" target="_blank" rel="noopener">Foundations of Digital Marketing and E-commerce</a></li><li><a href="https://coursera.org/verify/8KADU59M7ARW" target="_blank" rel="noopener">Attract and Engage Customers with Digital Marketing</a></li><li><a href="https://coursera.org/verify/S2DV4O56HDEA" target="_blank" rel="noopener">From Likes to Leads: Interact with Customers Online</a></li><li><a href="https://coursera.org/verify/O912IP8AAU3K" target="_blank" rel="noopener">Think Outside the Inbox: Email Marketing</a></li><li><a href="https://coursera.org/verify/YSHNJXY2SQVM" target="_blank" rel="noopener">Assess for Success: Marketing Analytics and Measurement</a></li><li><a href="https://coursera.org/verify/KVEMI1EYYSUV" target="_blank" rel="noopener">Make the Sale: Build, Launch, and Manage E-commerce Stores</a></li></ul><p class="cvn">Each course links to its Coursera verification page.</p></div></div>
+</div></section>
+
+<style>
+#contact{background:linear-gradient(180deg,#5a63f6,#3b3df0);padding:clamp(80px,10vw,140px) var(--pad) 40px;text-align:center}
+#contact h2{font-size:clamp(56px,9vw,140px);margin:0}
+#contact>p{color:#e2e4ff;max-width:30em;margin:18px auto 0}
+.mailrow{display:flex;justify-content:center;align-items:center;gap:12px;flex-wrap:wrap;margin-top:26px}.mail{font-size:clamp(28px,4.4vw,54px);color:#fff;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:6px;word-break:break-all}.cp{border:1px solid rgba(255,255,255,.55);background:transparent;color:#fff;border-radius:99px;min-height:36px;padding:0 14px;font:500 13px Inter,sans-serif;cursor:pointer}.cp:hover{background:#fff;color:var(--acc)}
+.cf{max-width:460px;margin:34px auto 0;display:grid;gap:10px;text-align:left}
+.cf input,.cf textarea{width:100%;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);border-radius:10px;color:#fff;font:15px Inter;padding:13px 14px;resize:vertical}
+.cf input::placeholder,.cf textarea::placeholder{color:#d5d8ff}
+.cf input:focus,.cf textarea:focus{outline:none;border-color:#fff}
+.cf .btn{justify-self:start;background:#fff;color:var(--acc);min-height:44px;padding:0 20px}
+#cfo{min-height:1.5em;font-size:14px;color:#fff}
+.cft{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:80px;font-size:12px;color:#d5d8ff}
+.cft a{margin-left:14px}
+</style>
+<section class="blue" id="contact">
+<p class="mono" style="color:#e2e4ff">Contact</p>
+<h2 class="serif">Let's build <em>yours.</em></h2>
+<p>Hiring for growth, performance or paid acquisition, wherever you are? Tell me what you're working on.</p>
+<div class="mailrow"><a class="mail serif" href="mailto:roshini@suppliable.in">roshini@suppliable.in</a><button class="cp" type="button" id="cpm">Copy</button></div>
+<form class="cf" id="cf" novalidate><input id="cn" placeholder="Your name" autocomplete="name"><input id="ce" type="email" placeholder="Work email" autocomplete="email"><textarea id="cm" rows="3" placeholder="The role or project"></textarea><button class="btn">Write the email →</button><p id="cfo" aria-live="polite"></p></form>
+<div class="cft"><span>© 2026 Roshini · Chennai → Utrecht, Feb 2027</span><span><a href="https://www.linkedin.com/in/roshini-suppliable/" rel="noopener">LinkedIn ↗</a><a href="https://suppliable.in/" rel="noopener">Suppliable ↗</a><a href="#top">Top ↑</a></span></div>
+</section>
+
+<style>
+#md{position:fixed;inset:0;z-index:200;background:rgba(8,8,14,.82);backdrop-filter:blur(8px);display:grid;place-items:center;padding:20px;opacity:0;visibility:hidden;transition:opacity .4s,visibility .4s}
+#md.open{opacity:1;visibility:visible}
+.mb{width:min(980px,100%);max-height:92svh;overflow:auto;background:#fff;border-radius:12px;transform:scale(.92) translateY(20px);transition:transform .6s var(--o)}
+#md.open .mb{transform:none}
+.mh{aspect-ratio:16/8;position:relative;overflow:hidden;background:#ecebe6}
+.mh .cd{position:absolute;inset:0;width:100%;height:100%;border-radius:0;box-shadow:none}
+.mh .cd{font-size:clamp(13px,2vw,22px)!important}
+.mx{position:absolute;top:12px;right:12px;width:36px;height:36px;border-radius:50%;border:0;background:#141414;color:#fff;z-index:3}
+.mc{padding:clamp(20px,3vw,36px)}
+.mc h3{font:400 clamp(36px,4vw,56px)/1 'Instrument Serif',serif;margin:6px 0 10px}
+.mc .l{color:#4a4843;font-size:17px;margin:0 0 20px}
+.mg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:28px}
+.mg h4{font:500 11px 'JetBrains Mono',monospace;text-transform:uppercase;color:var(--acc);margin:0 0 8px}
+.mg p{margin:0 0 18px;color:#3c3a36}
+.mg ol{margin:0;padding-left:18px;color:#3c3a36}.mg li{margin-bottom:8px}
+.dx{margin-top:30px}.dx h4,.ld h4{font:500 15px/1.3 Inter,sans-serif;margin:0 0 12px;color:var(--ink)}
+.dtw{overflow-x:auto;border:1px solid var(--line);border-radius:8px}.dt{width:100%;border-collapse:collapse;font-size:13px;min-width:520px}.dt th{text-align:left;color:var(--mute);font-weight:400;padding:10px 12px;border-bottom:1px solid var(--line);white-space:nowrap}.dt td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}.dt tr:last-child td{border-bottom:0}.dt .n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.db{display:grid;gap:9px;border:1px solid var(--line);border-radius:8px;padding:16px}.db div{display:grid;grid-template-columns:150px minmax(0,1fr) 170px;align-items:center;gap:14px;font-size:13px}.db i{height:8px;border-radius:4px;background:#ecebf7;position:relative;overflow:hidden}.db i b{position:absolute;left:0;top:0;bottom:0;background:var(--acc);border-radius:4px}.db span:last-child{text-align:right;color:var(--mute);font-variant-numeric:tabular-nums}
+.dn{font-size:12px;line-height:1.5;color:var(--mute);margin:10px 0 0}
+.dl{border:1px solid var(--line);border-radius:8px}.dl div{display:grid;grid-template-columns:150px minmax(0,1fr);gap:14px;padding:11px 16px;border-bottom:1px solid var(--line);font-size:13px;line-height:1.5}.dl div:last-child{border-bottom:0}.dl b{font-weight:500}
+.ld{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:30px}.ld>div{border:1px solid var(--line);border-radius:8px;padding:18px}.ld ul{margin:0;padding-left:18px;font-size:13px;line-height:1.55;display:grid;gap:6px}.ld>div:first-child li::marker{color:var(--acc)}
+@media(max-width:700px){.dtw{border:0;overflow:visible}.dt{min-width:0;display:block}.dt thead{display:none}.dt tbody,.dt tr{display:block}.dt tr{border:1px solid var(--line);border-radius:8px;margin-bottom:8px;padding:6px 0}.dt td{display:flex;justify-content:space-between;gap:14px;border:0;padding:5px 14px;text-align:right}.dt td::before{content:attr(data-l);color:var(--mute);text-align:left;flex:none;max-width:45%}.dt td:first-child{font-weight:500;text-align:left}.dt td:first-child::before{display:none}.db div{grid-template-columns:1fr auto;gap:4px 10px}.db i{grid-column:1/-1;order:3}.dl div{grid-template-columns:1fr;gap:2px}.ld{grid-template-columns:1fr}}
+.mr{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:8px;overflow:hidden;margin-top:24px}
+.mr div{background:#fff;padding:16px}.mr b{font:400 38px/1 'Instrument Serif',serif;display:block}.mr div:first-child b{color:var(--acc)}.mr span{font-size:12px;color:var(--mute)}
+.mgal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:22px}.mgal figure{margin:0;position:relative;aspect-ratio:var(--ar,4/5);border-radius:8px;overflow:hidden}.mgal figure:first-child{grid-column:1/-1;aspect-ratio:16/9}.mgal.flat{grid-template-columns:repeat(var(--c),minmax(0,1fr))}.mgal.flat figure:first-child{grid-column:auto;aspect-ratio:4/5}@media(max-width:700px){.mgal.flat,.mgal{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.mf{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-top:20px}
+.mf .tg{display:flex;gap:6px;flex-wrap:wrap}.mf .tg span{font-size:11px;border:1px solid var(--line);border-radius:99px;padding:3px 9px;color:var(--mute)}
+@media(max-width:760px){.mg{grid-template-columns:1fr}}
+</style>
+<div id="md" role="dialog" aria-modal="true" aria-labelledby="mdt"><div class="mb" id="mb"></div></div>
+
+<style>
+/* card designs: sizes in em, card font-size set from its width */
+.cd{font-family:Inter,sans-serif;color:#141414;line-height:1.15}
+.cd .sv{font-family:'Instrument Serif',serif;letter-spacing:-.02em}
+.cd .mn{font:500 .62em 'JetBrains Mono',monospace;letter-spacing:.04em;text-transform:uppercase}
+.d{position:absolute;inset:0;padding:7%;overflow:hidden}
+</style>
+
+<script>
+{
+const P=[
+ {id:'suppliable',wide:1,h:'#ff3d81',title:'Suppliable',tag:'Founder · Construction quick-commerce · Chennai',sum:'Building materials, on site in 60 minutes. I built the company and ran its growth from day one.',
+  role:'Founder: growth, product, ops, finance',when:'Incubated at NSRCEL, IIM Bangalore',where:'Chennai, one MVP store, 10 km radius',
+  prob:'Contractors, painters, plumbers and electricians lose hours ringing suppliers, comparing prices and arranging transport for cement, steel, paint, AAC blocks and plumbing materials. Material on site late means labour standing idle.',
+  idea:'A hybrid model, about 80% warehouse and 20% retail. I started as a quick-commerce aggregator and moved to owning supply and stock so we could keep the delivery promise.',
+  moves:['Ran acquisition across Google Ads, Meta Ads, app-install campaigns and SEO, all tied to orders, not installs.','Shaped the Flutter app with developers: discovery, checkout, order tracking and payment integrations.','Onboarded suppliers, negotiated pricing and built the warehouse, inventory and last-mile delivery processes.','Tracked CAC, gross margin and opex every week to decide where the next rupee went.'],
+  res:[['$370K','cumulative revenue by 2025'],['$37–47K','monthly sales at peak'],['Break-even','operationally, bootstrapped'],['60 min','delivery promise']],
+  stack:['Google Ads','Meta Ads','GA4','Firebase','Flutter','Node.js','Zoho Books','Razorpay','MSG91']},
+ {id:'geo',h:'#b8f1ff',title:'Paid acquisition on Google and Meta',tag:'Paid acquisition · App campaigns',sum:'Google brought the most installs. Meta brought the customers. I measured what each install was actually worth and moved the budget.',
+  role:'Growth lead: campaigns, creative and tracking',when:'Jun – Dec 2026',where:'Google App campaigns, Instagram and Facebook',
+  prob:'Suppliable launched its Android app in 2026 and needed contractors and site buyers in Chennai to install it and order. The budget was small, about $315 a month across both platforms, so every install had to be someone who could order, inside the area we deliver to.',
+  idea:'Judge channels by what installs do next, not by cost per install. A cheap install that never sees a product is not cheap.',
+  moves:['Ran a Google App campaign on a radius around our Chennai service area, plus Meta stories and feed ads on Instagram and Facebook.','Made the ad creatives myself: statics, stories and Reels with real, site-led visuals.','Set up GA4 and Firebase tracking for the app and linked Google Ads to GA4.','Narrowed geo-targeting to the serviceable area once uninstalls showed we were reaching people we could not deliver to.','Moved budget to what produced engaged users: Google ran June to October, Meta June to September and again from November. When Google wound down in October, installs fell 63% but buyers hit their best month, 18.'],
+  res:[['19.6%','of Meta installs reached the cart'],['1.9%','of Google installs did'],['6,680','installs for about $880 spend'],['$0.10','Google cost per install, Meta $0.25']],
+  data:[{k:'viz',v:'channels',t:'New users by channel, each month',note:'GA4 first-user source, 1 Jun – 13 Dec 2026. Direct includes WhatsApp shares and sales QR codes. December runs to the 13th.'},{k:'table',t:'What an install was worth, by channel',head:['Channel','Installs','Sign-up','Add to cart','Uninstalled','Time in app'],rows:[['Google Ads','2,210','0.6%','1.9%','60%','40 s'],['Instagram','825','12.5%','20.1%','56%','3 m 44 s'],['Facebook','537','13.2%','18.8%','56%','4 m 25 s'],['Play Store organic','551','16.5%','18.0%','35%','20 m 28 s']],note:'Share of installs from each first-user source that later did each action. GA4, 18 Apr – 13 Dec 2026.'},
+   {k:'bars',t:'Installs that added to cart',rows:[['Google Ads',1.9,'1.9% · 41 of 2,210'],['Meta',19.6,'19.6% · 267 of 1,362'],['Play organic',18.0,'18.0% · 99 of 551']],max:20,note:'A Meta install was about ten times as likely to reach the cart, and stayed in the app five to six times as long. Installs peaked at 1,681 new users in July and fell to a few hundred when campaigns paused.'},
+   {k:'viz',v:'cities',t:'Where users were',note:'Active users by city, GA4. Targeting matched the city, but city-level targeting still reached people outside the delivery radius.'},{k:'table',t:'Budget and cost per install',head:['Campaign','Installs','CPI'],rows:[['Google App campaign, Chennai 10 km','5,230','$0.10'],['Meta stories','1,450','$0.25'],['Total','6,680','about $880 spend']],note:'Spend, installs and CPI as reported by the ad platforms. GA4 counted 2,210 first opens from Google Ads, which is a measurement finding of its own.'}],
+  learn:['Cost per install flatters the wrong channel. Cost per add-to-cart told the real story.','Geo-targeting has to match the delivery radius, not the city name.','Real, site-led creative beat AI-generated video, which users did not connect with.'],
+  diff:['Optimise Google App campaigns to an in-app action like add_to_cart or purchase, not installs.','Import ad costs into GA4 from day one.','Run Meta on a tight radius around each stock point and exclude out-of-area users.'],
+  stack:['Google App Campaigns','Meta Ads','GA4','Firebase','Creative']},
+ {id:'analytics',h:'#c9b9ff',title:'The app growth funnel',tag:'Measurement · GA4 · Firebase',sum:'Installs were growing but orders were not keeping pace. I tracked the app event by event and found the biggest leak was delivery coverage, not checkout.',
+  role:'Owner of the event plan and reporting',when:'Jun – Dec 2026',where:'Suppliable Android app, GA4 and Firebase',
+  prob:'Ad platforms report installs. The business runs on orders. Between the two sat a black box, so we could not tell whether to fix the ads, the app or the catalogue.',
+  idea:'Track failure as carefully as success. The failure events are where the growth ideas are.',
+  moves:['Defined the event plan: location, browse, cart, checkout, payment and purchase, plus failure events for unserviceable locations, zero-result searches, failed OTPs and failed payments.','Got it built into the app with the developers and owned the reporting.','Read the funnel step by step to see exactly where people dropped.','Turned every leak into a proposed experiment for product and marketing.'],
+  res:[['4,985','installs tracked'],['36%','set a delivery location'],['86%','of those were outside our area'],['5.5','orders per buyer']],
+  data:[{k:'viz',v:'funnel',t:'Users reaching each step',note:'Users who triggered each event, GA4, 1 Jun – 13 Dec 2026. Counts are per step, so returning customers are included.'},
+   {k:'viz',v:'active',t:'Monthly active users',note:'Activity followed the paid push in July and August, while the number of buyers stayed steady at 6 to 18 a month: Suppliable ran on repeat customers. December runs to the 13th.'},{k:'table',t:'Where people dropped off',head:['Leak','Users','What it means'],rows:[['Installed, never set a location','3,182','Two thirds left before seeing anything local'],['Hit “unserviceable location”','1,543','86% of location setters were outside our delivery area. After I narrowed targeting, the monthly share fell from 93% to 74%.'],['Searched, got zero results','343','Catalogue gaps: demand we could not serve'],['Tapped “notify me” on coming-soon items','264','Unmet demand worth stocking'],['OTP failed at login','90','338 failed attempts: friction at sign-up'],['Payment or checkout failed','54','30 payment failures and 24 checkout failures']]},
+   {k:'list',t:'Experiments I proposed',rows:[['Location first','Ask for location on the first screen and show the delivery zone before browsing.'],['Waitlist','Capture out-of-zone users as a waitlist and use them to choose the next stock point.'],['Stock the demand','Stock the top zero-result searches and coming-soon items.'],['Login fallback','Add WhatsApp or Truecaller login when OTP fails.'],['Guest checkout','Test guest checkout for first orders.']]},
+   {k:'list',t:'Measurement gaps I found',rows:[['Attribution','All 48 purchasers show direct or Play organic as their first source, so paid installs either did not buy or lost their source on reinstall.'],['Platform vs GA4','Google Ads reports 5,230 installs; GA4 shows 2,210 first opens from Google Ads.'],['No cost data','Without imported spend, cost per sign-up, cart and order cannot be computed in one place.'],['Retention','Event data kept for two months limits sequences and cohorts.']]}],
+  learn:['The biggest leak was delivery coverage, not the checkout screen.','Failure events like unserviceable location, zero results and failed OTP are where the growth ideas are.','Repeat buyers carry the business: 5.5 orders per purchaser.'],
+  diff:['Set GA4 data retention to 14 months on day one.','Tag internal and test devices so they never mix with customers.','Track first purchases separately from repeat purchases.'],
+  stack:['GA4','Firebase','Event design','Funnel analysis']},
+ {id:'conversion',h:'#ff3d81',title:'From installs to orders',tag:'Creative · Segmentation · Re-engagement',sum:'Creative, audiences, landing pages and push notifications: how I turned more of the right people into buyers.',
+  role:'Growth and creative lead',when:'Jun – Dec 2026',where:'Suppliable app and suppliable.in',
+  prob:'Getting installs was the easy part. Getting contractors inside the delivery area to order, and to order again, was the real job.',
+  idea:'Speak to each buyer about their own problem, show real sites instead of stock-style ads, and bring people back cheaply.',
+  moves:['Replaced early AI-generated videos, which did badly, with witty, site-true creative in Suppliable violet and orange: the everyday chaos of a Chennai site, solved in 60 minutes.','Split the audience into four segments, each with its own message.','Built a free material calculator on suppliable.in for cement bags, paint, AAC blocks, TMT steel and waterproofing, with a one-tap WhatsApp quote.','Used push notifications to bring people back: 885 users received one and 224 opened it.'],
+  res:[['$9,959','in-app revenue'],['265','orders from 48 buyers'],['$37.60','average order'],['25%','push open rate']],
+  data:[{k:'viz',v:'revenue',t:'Revenue by month',note:'In-app purchase revenue, GA4, converted to USD. Hover a bar to see orders. December runs to the 13th.'},{k:'viz',v:'category',t:'Revenue by category',note:'Cement makes up almost half of in-app revenue, so it leads the creative and the stock planning.'},{k:'table',t:'Audience segments',head:['Segment','Need','Message'],rows:[['Contractors and site engineers','Stop work stalling on one missing item','On site in 60 minutes'],['Builders and bulk buyers','Price and volume','Bulk quotes, wholesale pricing'],['Homeowners and interior designers','Know what to buy','Free material calculator'],['Tamil-first buyers','Order without typing','Voice search in Tamil and English']],note:'Reach matched the target city: 79% of Google Ads installs and 86% of Instagram installs were in Chennai.'}],
+  learn:['Creative that looks like a real site earns attention that stock-style ads do not.','Revenue followed the acquisition push with a lag: it peaked in September, after the July–August push. Judge campaigns over weeks, not days.','Push notifications are a cheap, measurable re-engagement channel.'],
+  diff:['Build remarketing audiences from cart abandoners: 791 people added to cart and only 220 checked out.','Send app-install ads to the calculator page for high-intent searches.','Report revenue by acquisition cohort, not only by month.'],
+  imgs:[61,60,45],ar:'4/5',hero:'sup-app-trio',
+  stack:['Creative strategy','Segmentation','Landing pages','Push notifications','GA4']},
+ {id:'qualiyoo',h:'#ff6a2a',title:'Qualiyoo: Meta ads that finally counted',tag:'Paid social · Measurement',sum:'GA4 showed Meta traffic, but none of it came from India. I tagged the ads, sent clicks to a call-back page, and got the first tracked lead within two weeks.',
+  role:'Meta ads, GA4 diagnosis, URL tagging and lead-page routing',when:'Nov – Dec 2026',where:'Qualiyoo, building inspection and technical services, Chennai and Bengaluru',
+  prob:'GA4 logged 26 visits from Facebook between 26 and 30 November. None came from India: they were all US, Swedish and Irish towns, mostly where Meta runs data centres. Every visit carried an fbclid, five landed on the privacy page, nobody started a form, and GA4 filed them all as Organic Social.',
+  idea:'That pattern matches Meta’s link-preview crawler, not people in our service area. The ads had no URL tags, so crawler hits and real clicks could not be told apart. Fix the measurement before judging the ads.',
+  moves:['Added URL parameters to every ad: utm_source=ig or fb, utm_medium=paid and the campaign ID.','Sent ad clicks to the /call-back/ lead page instead of the home page.','Checked GA4 sessions against the enquiries sheet, so each lead could be traced to its ad.','First tagged visit landed on 1 December 2026.'],
+  res:[['0 → 35','visits from India, before vs after'],['40%','engaged sessions, up from 23%'],['34 of 35','tagged visits reached the lead page'],['1','call-back request, Bengaluru, 15 Dec']],
+  data:[{k:'table',t:'Before and after URL tagging',head:['','Before (26–30 Nov)','After (1–16 Dec)'],rows:[['Sessions from Facebook or Instagram','26','35'],['Sessions from India','0','35'],['Engaged sessions','6 (23%)','14 (40%)'],['Landed on the call-back page','18','34'],['Form submits','0','1'],['Call-back requests in the enquiries sheet','0','1']],note:'GA4 property for qualiyoo.com and the Qualiyoo enquiries sheet, read 16 December 2026. 16 December is a partial day.'},
+   {k:'bars',t:'Where the visits came from: before',rows:[['Prineville, US',6,'6'],['Luleå, SE',4,'4'],['Gallatin, US',4,'4'],['Dublin, IE',3,'3'],['Boardman, US',3,'3']],max:22,note:'Untagged sessions, 26–30 November. Not one from India.'},
+   {k:'bars',t:'Where the visits came from: after',rows:[['Chennai',22,'22'],['Bengaluru',9,'9'],['Coimbatore',1,'1'],['Erode',1,'1'],['Hubballi',1,'1'],['Mangaluru',1,'1']],max:22,note:'Tagged sessions, 1–16 December. All 35 from India, 31 from Chennai or Bengaluru.'},
+   {k:'bars',t:'Tagged funnel, 1–16 December',rows:[['Tagged sessions',35,'35'],['Landed on /call-back/',34,'34'],['Engaged',14,'14'],['Started the form',1,'1'],['Submitted',1,'1']],max:35,note:'The one lead: a call-back request for architectural design from Bengaluru, matched to an ig / paid form submit on the call-back page in the same hour. Spend, reach and cost per lead were not connected, so they are not shown.'}],
+  learn:['Check where traffic comes from before trusting it. 26 visits looked like interest and were most likely Meta’s crawler.','Tag every ad URL from day one, or crawler hits and real clicks blur together.','Send paid clicks to a page built for one action, and match leads back to the ad.'],
+  diff:['Connect Ads Manager so spend, reach and cost per lead sit next to GA4.','Make form_submit a GA4 key event: it logged zero key events in this period.','Test a fear angle against a price angle on a fixed daily budget, and pipe Instant Form leads into the enquiries sheet.'],
+  hero:'qy-board',imgs:[89,88,90,91],ar:'3/4',stack:['Meta Ads','GA4','UTM tagging','Landing pages','Lead tracking']},
+ {id:'seo',h:'#ff3d81',title:'SEO from zero',tag:'SEO · Content · Organic',sum:'I built SEO from nothing into Suppliable’s biggest traffic channel, with a free material calculator that brings contractors in.',
+  role:'SEO and content lead',when:'Suppliable',where:'Website + landing pages',
+  prob:'Paid acquisition gets expensive to scale in a niche B2B category. We needed contractors to find us when they searched for materials.',
+  idea:'Build organic visibility around the searches contractors already make, with landing pages built to convert.',
+  moves:['Set the SEO strategy and content plan around materials and local intent.','Built a free material calculator that ranks for the questions contractors search before they buy.','Wrote accurate, specification-level product descriptions for the whole catalogue, with no invented claims.','Tracked landing page performance and adjusted for conversion, not just traffic.'],
+  res:[['#1','traffic channel, built from zero'],['Free','calculator that turns searches into leads']],
+  stack:['SEO','Content strategy','Landing pages','GA4']},
+ {id:'kpibot',h:'#b8f1ff',title:'AI KPI bot',tag:'AI · Automation · Reporting',sum:'A scheduled Claude agent that reads GA4 and Meta Ads through MCP connectors I built and posts one report to Slack every morning.',
+  role:'Builder',when:'2026, runs daily at 10:00',where:'Claude, custom MCP connectors, Slack',
+  prob:'Daily reporting meant opening three dashboards and copying numbers into a message. That is slow and boring, and things get missed.',
+  idea:'Let AI do the collection and the first read, so people start the day with decisions, not data entry.',
+  moves:['Built custom MCP connectors so Claude can read GA4 and both Meta ad accounts, strictly read-only.','Report covers campaign spend, CTR, CPC and cost per result, plus users and new users compared with the same day last week.','Adds installs and uninstalls, purchases and revenue, the 10 most viewed products and products nobody opened.','Estimates cart and checkout abandonment, and leads with an alert if payments, OTP or checkout failed, the app crashed or searches returned nothing.'],
+  res:[['Daily','report in #suppliable-daily-report'],['2 sources','GA4 + Meta in one message'],['Same day','fixes when something breaks']],
+  stack:['Claude','MCP','GA4','Meta Ads','Slack']},
+ {id:'kcs',h:'#c9b9ff',title:'KCS Foundations',tag:'Family business · Construction and real estate',sum:'35+ years of building affordable homes in Chennai. It is where I learned the industry from the ground up.',
+  role:'Exposure across business and brand',when:'35+ years in business',where:'Chennai',
+  prob:'Affordable housing runs on thin margins, reliable procurement and trust. It is the construction ecosystem Suppliable was built to serve.',
+  idea:'Understand the customer before selling to them. Contractors’ real problems came from here.',
+  moves:['Learned procurement, materials and contractor relationships first-hand.','Worked on creative direction and visual identity for the brand.'],
+  res:[['150+','homes delivered'],['30+','completed projects'],['50+','construction contracts'],['~$1M','revenue in a recent year']],
+  stack:['Construction','Real estate','Branding']},
+ {id:'salesbuddy',h:'#ff3d81',title:'SalesBuddy',tag:'Product · Built with Claude',sum:'An app I built to run my field sales team: leads, calls, reminders and a live map of where everyone is.',
+  role:'Builder and user',when:'Built with Claude',where:'Field sales, Chennai',
+  prob:'My field sales executives worked out of notebooks and WhatsApp. I couldn’t see which leads were moving, who had called whom or where the team was during the day.',
+  idea:'Build the simplest tool that makes my own work easier rather than buy a big CRM nobody would open.',
+  moves:['Executives log leads and calls and get a to-do list with reminders.','A central dashboard shows what is happening across the team.','Field location pins show where each executive is working.','Paired it with a tagged Play Store QR so every app install from a sales visit is credited to the right person in GA4.'],
+  res:[['1 dashboard','for the whole field team'],['Per-rep','install attribution via QR']],
+  stack:['Claude','Vibe coding','GA4','UTM tracking']},
+ {id:'sites',h:'#b8f1ff',title:'Websites I built',tag:'Web · Vibe coded with AI',sum:'Five live or launching sites for my own businesses and for clients, built with Claude.',
+  role:'Designer and builder',when:'2026',where:'Chennai',
+  prob:'Small businesses need sites that look premium and convert, without an agency budget or timeline.',
+  idea:'Pair my brand and conversion instincts with AI coding to ship real sites fast.',
+  moves:['suppliable.in: the quick-commerce storefront, plus a launch landing page with live order tracking.','kcsfoundations.in: the family construction brand.','Qualiyoo: a construction-quality inspection brand with a multi-step enquiry form, file uploads and email notifications.','potatooo.com: home-cooked dog food with WhatsApp ordering.','sunshineskidz.in.'],
+  res:[['5','websites shipped']],
+  stack:['Claude','Wix','No-code builders','WhatsApp'],
+  links:[['suppliable.in','https://suppliable.in/'],['kcsfoundations.in','https://www.kcsfoundations.in/'],['potatooo.com','https://potatooo.com/'],['sunshineskidz.in','https://www.sunshineskidz.in/']]},
+ {id:'bexo',h:'#c9b9ff',title:'Bexo',tag:'',only:1,hero:'bexo-board',imgs:[77,78,79,80,81,82,83,84,85,86],ar:'4/5',stack:[]}
+];
+P.splice(1,0,{id:'potatoo',title:'Potatoo',tag:'Brand identity · Packaging · Web',sum:'Brand and website for a home-cooked dog food startup in Chennai: meals your dog will do a happy dance for.',role:'Brand and creative',when:'2026',where:'Chennai',
+prob:'Home-cooked dog food is a trust purchase. Owners need to believe the food is fresh, safe and made with care, and a brand-new label has no reviews to lean on.',
+idea:'Make it feel like a friendly neighbourhood kitchen: a corgi chef mascot, soft cream, lavender, blush and sage, and one simple promise: home-cooked meals for very good dogs.',
+moves:['Created the corgi chef mascot and the rounded POTATOO wordmark.','Built a soft pastel palette of cream, lavender, blush and sage that feels fresh and gentle.','Carried it across a poster, “Cooked fresh today” tags, tote bags and meal boxes.','Designed potatooo.com: a warm hero that says what it is in one line, a daily menu with veg and non-veg filters, and WhatsApp ordering one tap away on every screen.','Made it mobile-first, since most dog owners will find it on their phone, with a floating WhatsApp button and a “delivered hot” promise up front.'],
+res:[['1 tap','to order on WhatsApp'],['8','dishes on the daily menu'],['4','brand touchpoints designed']],
+stack:['Brand identity','Packaging','AI-assisted design','Web'],links:[['potatooo.com','https://potatooo.com/']],imgs:[22,23,24,18,19,20,21],hero:'potatoo-web'});
+P.splice(2,0,{id:'lucht',title:'Lucht',tag:'Brand site · Client portal · Brand identity',sum:'A calm, premium website, client portal and brand system for an architecture studio working between Amsterdam and Chennai.',role:'Web design and brand',when:'2026',where:'Amsterdam · Chennai',
+prob:'Clients of an architecture studio wait months, sometimes years, for their building, and spend that time chasing updates over WhatsApp and email. The studio\'s site showed beautiful work but did nothing once someone became a client.',
+idea:'Treat the whole client lifecycle as marketing: a cinematic site that sells the studio\'s way of thinking, and a client portal that keeps every drawing, estimate and site update in one place.',
+moves:['Designed a cinematic brand site around the studio\'s principles, such as “Light is a material” and “Spaces that breathe with their landscape”, with forest imagery and a refined display serif.','Designed a client portal preview showing live progress, spend against forecast, the next milestone and decisions waiting for the client, plus documents, specifications, BOQ and estimates.','Set the brand system: obsidian, charcoal, cream and amber, with a display serif for feeling and a clean sans for the interface.','Explored brand applications, including posters, stationery, signage, a brand book and merchandise, and an alternative line-and-triangle logo direction.'],
+res:[['3','surfaces: landing, portal, brand close'],['6','portal modules, from live status to recommendations'],['2','brand directions explored']],
+stack:['Web design','Product design','Brand identity','AI-assisted visuals'],links:[['View the live concept','https://claude.ai/artifact/TjhBgL5pqCZ8FaeFBCH7LV']],imgs:[31,32,25,26,27,28,29,30,34,38,35,36,37],hero:'lucht-board'});
+Object.assign(P.find(p=>p.id==='suppliable'),{imgs:[47,45,46,48,42,43,41],hero:'suppliable-board',links:[['suppliable.in','https://suppliable.in/']]});
+P.push({id:'truths',title:'Site truths',tag:'Instagram series · Copywriting',sum:'Six posts about the one small thing that stalls a whole construction site, each fixed in 60 minutes.',role:'Concept, copy and design',when:'2026',where:'@suppliable_india',
+prob:'Contractors do not open Instagram for brand stories. But every one of them knows the feeling of a full crew standing around, waiting on one missing part.',
+idea:'Make people feel seen first and sell second. Each post starts from a real site moment: a tiny elbow joint holding up a whole bathroom, the contractor who is “reaching in 5 mins”, the last drop of paint on the last wall.',
+moves:['Turned six everyday site problems into one-line jokes a contractor would recognise instantly.','Added hand-drawn notes, a WhatsApp bubble and a scribbled shopping list so the posts look like a site, not an ad.','Ended every post on the same fix: delivered in 60 minutes.','Showed off Tamil and English voice search through a real-looking list: “send 3 pipes + that black thing”.'],
+res:[['6','posts in the series'],['1','idea: the site waits on one small thing'],['2','languages, Tamil and English']],
+stack:['Social content','Copywriting','Art direction','Instagram'],imgs:[61,60,59,62,63],hero:'st-board',flat:5});
+P.push({id:'ads',title:'Eight print ads',tag:'Print and social ads · Art direction',sum:'Eight product ads with one promise: whatever the job is missing, it reaches site in 60 minutes.',role:'Art direction and copy',when:'2026',where:'Suppliable',
+prob:'A delivery promise is hard to make memorable. “Building materials in 60 minutes” is clear, but on its own it reads like every other delivery app.',
+idea:'I took print ads I had saved on Pinterest and rebuilt each idea around one Suppliable category, so every poster sells one product and repeats the same promise.',
+moves:['Picked the things people run out of mid-job: paint, TMT bars, cement, spanners, hammers, pliers and drill bits.','Wrote one short headline per poster with a visual pun: a peacock tail made of paint swatches, an elephant on a bridge of TMT bars, a hammer finishing the word “Today”.','Kept the system strict: violet, signal orange and amber, one headline, one orange promise line, logo bottom right.','Sized everything at 1080×1350 for Instagram and Meta feed placements.'],
+res:[['8','posters, one per category'],['1','promise in every ad'],['1080×1350','feed-ready format']],
+stack:['Art direction','Copywriting','AI-assisted visuals','Meta creative'],imgs:[53,54,55,56,57,49,52,51],hero:'ads-board',flat:4});
+Object.assign(P.find(p=>p.id==='kcs'),{tag:'Family business · Brand system · Web',imgs:[64,66,67,68],ar:'4/3',gal2:{t:'Instagram launch grid',imgs:[71,72,73,74,75]},hero:'kcs-board',links:[['kcsfoundations.in','https://www.kcsfoundations.in/']],stack:['Brand identity','Web','Outdoor','Print','Social','Customer experience']});
+P.find(p=>p.id==='kcs').moves.splice(1,1);P.find(p=>p.id==='kcs').moves.push('Built a Bauhaus-inspired brand system from the royal blue, crimson and gold pillars of the KCS mark, with Inter Tight, Cormorant and Space Mono.','Carried it across kcsfoundations.in on desktop and mobile, site hoardings (“Building trust, brick by brick.”), citylight posters across Chennai and a printed project lookbook.','Planned a six-post Instagram launch grid: the flagship project, a spirit level for “Level with you.”, real interiors, a brass heritage plaque and the founder’s line, “Build every home as if you’re building it for your own family.”','Designed the moment that matters most to a buyer: a key handover kit with a gold key on a royal blue fob and a “Welcome home.” card, so the brand ends the purchase with a feeling, not a receipt.','Put the projects up front, from The Gold and The Emerald in Ottiyambakkam to the sold-out Golden Lotus in Sholinganallur.');
+P.find(p=>p.id==='suppliable').moves.splice(2,0,'Built the brand: violet and signal orange, the 60-minute promise on trucks, crew T-shirts, outdoor posters, Play Store screens and a Tamil-language frame for Chennai.');
+const $=s=>document.querySelector(s),esc=s=>String(s).replace(/[&<>"']/g,c=>"&#"+c.charCodeAt(0)+";");
+const still=matchMedia("(prefers-reduced-motion: reduce)").matches;
+const cl=(v,a=0,b=1)=>Math.min(b,Math.max(a,v));
+
+/* ---------- card designs: her brands, ads and dashboards ---------- */
+const DS=[
+/*0 cement ad*/`<div class="d" style="background:linear-gradient(150deg,#ffd250,#ff7d2e)"><span class="mn" style="background:#fff;padding:.2em .5em;border-radius:.3em">Sponsored</span><div class="sv" style="font-size:2.5em;font-style:italic;margin-top:.5em;max-width:62%;line-height:.92">Cement at your site in 60 min</div><div style="position:absolute;right:8%;bottom:9%;width:28%;aspect-ratio:3/4;background:#f5efe4;border-radius:.5em;transform:rotate(9deg);display:grid;place-items:center;font-weight:700;font-size:.8em;text-align:center;box-shadow:0 .6em 1.2em -.6em #0008">50 kg<br>OPC 53</div><span style="position:absolute;left:7%;bottom:9%;background:#141414;color:#fff;border-radius:.35em;padding:.45em .8em;font-size:.75em;font-weight:600">Install app</span></div>`,
+/*1 potatoo*/`<div class="d" style="background:#d9ccf7"><span class="mn" style="color:#6b4fb8">Potatoo · Chennai</span><div class="sv" style="font-size:2.3em;margin-top:.3em;line-height:.92">Fresh food,<br><i>happy dogs.</i></div><div style="position:absolute;right:-8%;bottom:-18%;width:52%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 40% 40%,#f2c48d 0 34%,#c97a3a 35% 58%,#8a4a1e 59%)"></div><span style="position:absolute;left:7%;bottom:9%;background:#ff8fb8;border-radius:2em;padding:.4em .8em;font-size:.72em;font-weight:600">Order on WhatsApp</span></div>`,
+/*2 qualiyoo*/`<div class="d" style="background:#0f1418;color:#fff;background-image:linear-gradient(#ffffff10 1px,transparent 1px),linear-gradient(90deg,#ffffff10 1px,transparent 1px);background-size:1.6em 1.6em"><span class="mn" style="color:#f5c84c">Qualiyoo</span><div class="sv" style="font-size:2.6em;margin-top:.5em">Built <i>right.</i></div><div style="position:absolute;left:7%;right:7%;bottom:16%;height:2px;background:#f5c84c"></div><span class="mn" style="position:absolute;left:7%;bottom:7%;color:#9aa">Inspection · QA · Compliance</span></div>`,
+/*3 KCS*/`<div class="d" style="background:#efe6d6"><span class="mn" style="color:#a0522d">KCS Foundations · 35+ yrs</span><div class="sv" style="font-size:3em;margin-top:.2em">150+</div><div style="font-size:.85em">homes delivered</div><svg viewBox="0 0 100 70" style="position:absolute;right:6%;bottom:6%;width:46%"><path d="M8 38 50 6l42 32v30H8z" fill="#c0643b"/><rect x="18" y="38" width="64" height="30" fill="#f6efe2"/><rect x="42" y="48" width="16" height="20" fill="#2c2a26"/><rect x="24" y="44" width="12" height="10" fill="#9cc3d8"/><rect x="64" y="44" width="12" height="10" fill="#9cc3d8"/></svg></div>`,
+/*4 meta story*/`<div class="d" style="background:linear-gradient(135deg,#ff6aa8,#ff9e4a)"><div style="position:absolute;left:50%;top:8%;bottom:-20%;width:40%;transform:translateX(-50%);background:#fff;border-radius:1em 1em 0 0;padding:6% 5%;box-shadow:0 1em 2em -1em #0008"><span class="mn" style="color:#999">Sponsored</span><div style="margin:.5em 0;height:40%;border-radius:.5em;background:linear-gradient(150deg,#ffd250,#ff7d2e)"></div><div style="font-weight:700;font-size:.8em">Build faster.</div><div style="margin-top:.5em;background:#3b3df0;color:#fff;border-radius:.4em;text-align:center;padding:.4em;font-size:.65em;font-weight:600">Install now</div></div></div>`,
+/*5 slack*/`<div class="d" style="background:#fff;font-size:.82em"><div style="display:flex;gap:.5em;align-items:center;font-weight:700;border-bottom:1px solid #eee;padding-bottom:.5em"><i style="width:1.5em;height:1.5em;border-radius:.35em;background:#3b3df0;display:inline-block"></i>#daily-report<span style="margin-left:auto;font-weight:400;color:#999">10:00</span></div><div style="background:#fff2e5;border-left:.25em solid #ff7d2e;padding:.35em .5em;margin:.5em 0">⚠️ 3 payment failures</div>${[["Active users, Dec","314"],["Installs / uninstalls","81 / 93"],["Cart → checkout","28%"],["Top category","Cement"]].map(r=>`<div style="display:flex;justify-content:space-between;padding:.25em 0;border-bottom:1px dashed #eee"><span>${r[0]}</span><b>${r[1]}</b></div>`).join("")}</div>`,
+/*6 GA dashboard*/`<div class="d" style="background:#14161f;color:#fff"><span class="mn" style="color:#8a8cff">GA4 · App funnel</span><div style="display:grid;gap:.28em;margin-top:.5em">${[["Installed",4985,"4,985"],["Set location",1803,"1,803"],["Viewed product",1145,"1,145"],["Added to cart",791,"791"],["Checkout",220,"220"],["Purchased",48,"48"]].map(r=>`<div style="display:grid;grid-template-columns:7.4em 1fr 3em;gap:.5em;align-items:center;font-size:.7em;white-space:nowrap"><span style="color:#aaa">${r[0]}</span><i style="height:.5em;border-radius:1em;background:#2a2c3a;position:relative;overflow:hidden"><b style="position:absolute;left:0;top:0;bottom:0;width:${Math.max(2,r[1]/49.85)}%;background:${r[0]=="Purchased"?"#b6ff5c":"#8a8cff"};border-radius:1em"></b></i><span style="text-align:right">${r[2]}</span></div>`).join("")}</div></div>`,
+/*7 google search*/`<div class="d" style="background:#fff;font-size:.82em"><div style="border:1px solid #ddd;border-radius:2em;padding:.4em .9em;color:#555;margin-bottom:.8em">🔍 cement for 1000 sq ft</div><div style="background:#eef0ff;border-radius:.5em;padding:.5em"><span style="color:#188038;font-size:.85em">suppliable.in › calculator</span><div style="color:#1a0dab;font-size:1.15em">Free material calculator</div><span style="color:#555">Cement, sand and steel in seconds.</span></div><div style="margin-top:.6em;color:#1a0dab">Cement price list 2026</div></div>`,
+/*8 salesbuddy map*/`<div class="d" style="background:#d9ecd2"><svg viewBox="0 0 100 75" style="position:absolute;inset:0;width:100%;height:100%" preserveAspectRatio="xMidYMid slice"><path d="M-5 50 Q30 40 50 55 T105 30" stroke="#fff" stroke-width="6" fill="none"/><path d="M30 -5 Q35 40 20 80" stroke="#fff" stroke-width="4" fill="none"/><path d="M70 -5 L65 80" stroke="#fff" stroke-width="3" fill="none"/>${[[24,30],[52,52],[70,24],[82,58]].map(p=>`<g transform="translate(${p[0]} ${p[1]})"><path d="M0 0c-4-6-6-8-6-11a6 6 0 0 1 12 0c0 3-2 5-6 11z" fill="#3b3df0"/><circle cy="-11" r="2.2" fill="#fff"/></g>`).join("")}</svg><span style="position:absolute;left:7%;top:7%;background:#fff;border-radius:.4em;padding:.35em .6em;font-weight:700;font-size:.8em">SalesBuddy · 4 reps live</span></div>`,
+/*9 bexo*/`<div class="d" style="padding:0"><img src="img/bexo-lamp.webp" alt="Bexo: still lit ad" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block"></div>`,
+/*10 sunshine*/`<div class="d" style="background:#8fd3ff"><div style="position:absolute;right:-6%;top:-10%;width:40%;aspect-ratio:1;border-radius:50%;background:#ffd43b;box-shadow:0 0 0 .6em #ffd43b55"></div><div style="font-weight:800;font-size:2em;color:#fff;margin-top:1.2em;text-shadow:.06em .06em 0 #2b6cb0;letter-spacing:-.02em">Sunshines<br>Kidz</div><span class="mn" style="color:#1d4e89">Play · Learn · Grow</span></div>`,
+/*11 -20*/`<div class="d" style="background:#e8402c;color:#fff;display:grid;place-items:center;text-align:center"><div><div class="sv" style="font-size:4.2em;line-height:.85">19.6%</div><span class="mn">of Meta installs reached the cart</span></div></div>`,
+/*12 installs*/`<div class="d" style="background:#3b3df0;color:#fff;display:grid;place-items:center;text-align:center"><div><div class="sv" style="font-size:4em;line-height:.85">6,680</div><span class="mn">app installs · ~$880 spend</span></div></div>`,
+/*13 app*/`<div class="d" style="background:#ffe9d6;display:grid;place-items:center"><div style="width:34%;aspect-ratio:9/18;background:#fff;border:.35em solid #141414;border-radius:1.4em;padding:9% 6%;display:flex;flex-direction:column;gap:6%;transform:rotate(-7deg)"><i style="height:20%;border-radius:.4em;background:#ff7d2e"></i><i style="height:12%;border-radius:.4em;background:#f0ede7"></i><i style="height:12%;border-radius:.4em;background:#f0ede7"></i><i style="margin-top:auto;height:12%;border-radius:.4em;background:#3b3df0"></i></div><span class="mn" style="position:absolute;left:7%;top:7%">Suppliable app</span></div>`,
+/*14 insta grid*/`<div class="d" style="background:#fff;display:grid;grid-template-columns:repeat(3,1fr);gap:4%;padding:6%">${["#ff7d2e","#d9ccf7","#0f1418","#ffd84d","#3b3df0","#efe6d6"].map(c=>`<i style="background:${c};border-radius:.3em"></i>`).join("")}</div>`,
+/*15 90*/`<div class="d" style="background:#c6f432;display:grid;place-items:center;text-align:center"><div><div class="sv" style="font-size:4.4em;line-height:.85">5.5</div><span class="mn">orders per buyer</span></div></div>`,
+/*16 utrecht*/`<div class="d" style="background:#ff7a1a;color:#fff"><span class="mn">Next stop</span><div class="sv" style="font-size:2.4em;margin-top:.3em;font-style:italic">Goedemorgen,<br>Utrecht.</div><svg viewBox="0 0 100 20" style="position:absolute;left:0;bottom:8%;width:100%" preserveAspectRatio="none"><path d="M0 10 Q12 4 25 10 T50 10 T75 10 T100 10" stroke="#fff" stroke-width="2" fill="none"/><path d="M0 16 Q12 10 25 16 T50 16 T75 16 T100 16" stroke="#ffffff88" stroke-width="2" fill="none"/></svg></div>`,
+/*17 ads table*/`<div class="d" style="background:#fff;font-size:.78em"><span class="mn" style="color:#3b3df0">Google Ads · App campaign</span><div style="display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:.3em .5em;margin-top:.6em">${["Campaign","Installs","CPI","Chennai 10km","5,230","$0.10","Meta · Story","1,450","$0.25"].map((t,i)=>`<span style="${i<3?"color:#999":""};${i%3?"text-align:right":""}">${t}</span>`).join("")}</div><div style="position:absolute;left:7%;right:7%;bottom:10%;height:.5em;border-radius:1em;background:#eef0ff"><i style="display:block;width:68%;height:100%;border-radius:1em;background:#3b3df0"></i></div></div>`,
+/*18-21 Potatoo real work*/`<div class="d" style="padding:0"><img src="img/potatoo-poster.webp" alt="Potatoo brand: poster" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block"></div>`,`<div class="d" style="padding:0"><img src="img/potatoo-flatlay.webp" alt="Potatoo brand: flatlay" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block"></div>`,`<div class="d" style="padding:0"><img src="img/potatoo-tote.webp" alt="Potatoo brand: tote" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block"></div>`,`<div class="d" style="padding:0"><img src="img/potatoo-box.webp" alt="Potatoo brand: box" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block"></div>`,
+/*22-24 Potatoo website*/`<div class="d" style="padding:0"><img src="img/potatoo-web.webp" alt="Potatoo website: web" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block"></div>`,`<div class="d" style="padding:0"><img src="img/potatoo-phone.webp" alt="Potatoo website: phone" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block"></div>`,`<div class="d" style="padding:0"><img src="img/potatoo-laptop.webp" alt="Potatoo website: laptop" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block"></div>`,
+/*25-38 Lucht*/`<div class="d" style="padding:0"><img src="img/lucht-forest.webp" alt="Lucht: forest" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block"></div>`,`<div class="d" style="padding:0"><img src="img/lucht-lotus.webp" alt="Lucht: lotus" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block"></div>`,`<div class="d" style="padding:0"><img src="img/lucht-material.webp" alt="Lucht: material" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block"></div>`,`<div class="d" style="padding:0"><img src="img/lucht-portalposter.webp" alt="Lucht: portalposter" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block"></div>`,`<div class="d" style="padding:0"><img src="img/lucht-principle.webp" alt="Lucht: principle" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block"></div>`,`<div class="d" style="padding:0"><img src="img/lucht-silence.webp" alt="Lucht: silence" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block"></div>`,`<div class="d" style="padding:0"><img src="img/lucht-laptop.webp" alt="Lucht: laptop" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block"></div>`,`<div class="d" style="padding:0"><img src="img/lucht-framed.webp" alt="Lucht: framed" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block"></div>`,`<div class="d" style="padding:0"><img src="img/lucht-board.webp" alt="Lucht: board" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block"></div>`,`<div class="d" style="padding:0"><img src="img/lucht-stationery.webp" alt="Lucht: stationery" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block"></div>`,`<div class="d" style="padding:0"><img src="img/lucht-book.webp" alt="Lucht: book" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block"></div>`,`<div class="d" style="padding:0"><img src="img/lucht-tee.webp" alt="Lucht: tee" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block"></div>`,`<div class="d" style="padding:0"><img src="img/lucht-desk.webp" alt="Lucht: desk" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block"></div>`,`<div class="d" style="padding:0"><img src="img/lucht-sign.webp" alt="Lucht: sign" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block"></div>`,
+/*39-43 Suppliable, 44-63 below*/`<div class="d" style="padding:0"><img src="img/suppliable-board.webp" alt="Suppliable: brand and product board" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block"></div>`,`<div class="d" style="padding:0"><img src="img/suppliable-truck.webp" alt="Suppliable: delivery truck" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block"></div>`,`<div class="d" style="padding:0"><img src="img/suppliable-tee.webp" alt="Suppliable: crew T-shirts" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block"></div>`,`<div class="d" style="padding:0"><img src="img/suppliable-shelter.webp" alt="Suppliable: bus shelter poster" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block"></div>`,`<div class="d" style="padding:0"><img src="img/suppliable-still.webp" alt="Suppliable: product poster" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block"></div>`,
+/*44-63*/`<div class="d" style="padding:0"><img src="img/sup-app-bento.webp" alt="Suppliable: app screens" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block"></div>`,`<div class="d" style="padding:0"><img src="img/sup-voice.webp" alt="Suppliable: voice search ad" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block"></div>`,`<div class="d" style="padding:0"><img src="img/sup-hand.webp" alt="Suppliable: app in hand" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block"></div>`,`<div class="d" style="padding:0"><img src="img/sup-app-trio.webp" alt="Suppliable: three app screens" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block"></div>`,`<div class="d" style="padding:0"><img src="img/sup-track.webp" alt="Suppliable: order tracking" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block"></div>`,`<div class="d" style="padding:0"><img src="img/ad-today.webp" alt="Suppliable: Today hammer ad" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block"></div>`,`<div class="d" style="padding:0"><img src="img/ads-board.webp" alt="Suppliable: eight print ads" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block"></div>`,`<div class="d" style="padding:0"><img src="img/ad-drill.webp" alt="Suppliable: drill bit ad" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block"></div>`,`<div class="d" style="padding:0"><img src="img/ad-grip.webp" alt="Suppliable: pliers ad" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block"></div>`,`<div class="d" style="padding:0"><img src="img/ad-peacock.webp" alt="Suppliable: peacock paint ad" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block"></div>`,`<div class="d" style="padding:0"><img src="img/ad-elephant.webp" alt="Suppliable: TMT elephant ad" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block"></div>`,`<div class="d" style="padding:0"><img src="img/ad-lifting.webp" alt="Suppliable: cement ad" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block"></div>`,`<div class="d" style="padding:0"><img src="img/ad-paint.webp" alt="Suppliable: paint pour ad" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block"></div>`,`<div class="d" style="padding:0"><img src="img/ad-wrench.webp" alt="Suppliable: spanner ad" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block"></div>`,`<div class="d" style="padding:0"><img src="img/st-board.webp" alt="Suppliable: Site truths grid" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block"></div>`,`<div class="d" style="padding:0"><img src="img/st-wall.webp" alt="Suppliable: last drop of paint post" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block"></div>`,`<div class="d" style="padding:0"><img src="img/st-anna.webp" alt="Suppliable: reaching in 5 mins post" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block"></div>`,`<div class="d" style="padding:0"><img src="img/st-elbow.webp" alt="Suppliable: elbow joint post" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block"></div>`,`<div class="d" style="padding:0"><img src="img/st-wire.webp" alt="Suppliable: 6 o clock wire post" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block"></div>`,`<div class="d" style="padding:0"><img src="img/st-list.webp" alt="Suppliable: voice list post" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block"></div>`,
+/*64-65 KCS*/`<div class="d" style="padding:0"><img src="img/kcs-hoarding.webp" alt="KCS Foundations: site hoarding" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block"></div>`,`<div class="d" style="padding:0"><img src="img/kcs-board.webp" alt="KCS Foundations: brand and digital board" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block"></div>`,
+/*66-69 KCS*/`<div class="d" style="padding:0"><img src="img/kcs-key.webp" alt="KCS Foundations: key handover kit" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block"></div>`,`<div class="d" style="padding:0"><img src="img/kcs-citylight.webp" alt="KCS Foundations: citylight poster" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block"></div>`,`<div class="d" style="padding:0"><img src="img/kcs-lookbook.webp" alt="KCS Foundations: project lookbook" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block"></div>`,`<div class="d" style="padding:0"><img src="img/kcs-phone.webp" alt="KCS Foundations: mobile site" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block"></div>`,
+/*70-75 KCS social*/`<div class="d" style="padding:0"><img src="img/kcs-ig-grid.webp" alt="KCS Foundations: Instagram launch grid" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block"></div>`,`<div class="d" style="padding:0"><img src="img/kcs-ig-gold.webp" alt="KCS Foundations: The Gold and The Emerald post" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block"></div>`,`<div class="d" style="padding:0"><img src="img/kcs-ig-level.webp" alt="KCS Foundations: Level with you post" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block"></div>`,`<div class="d" style="padding:0"><img src="img/kcs-ig-quality.webp" alt="KCS Foundations: Quality you can see post" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block"></div>`,`<div class="d" style="padding:0"><img src="img/kcs-ig-heritage.webp" alt="KCS Foundations: heritage plaque post" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block"></div>`,`<div class="d" style="padding:0"><img src="img/kcs-ig-quote.webp" alt="KCS Foundations: founder quote post" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block"></div>`,
+/*76-86 Bexo*/`<div class="d" style="padding:0"><img src="img/bexo-board.webp" alt="Bexo: brand identity board" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block"></div>`,`<div class="d" style="padding:0"><img src="img/bexo-boxes.webp" alt="Bexo: mailer boxes" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block"></div>`,`<div class="d" style="padding:0"><img src="img/bexo-tote.webp" alt="Bexo: tote bag" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block"></div>`,`<div class="d" style="padding:0"><img src="img/bexo-chair.webp" alt="Bexo: second sitting chair ad" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block"></div>`,`<div class="d" style="padding:0"><img src="img/bexo-camera.webp" alt="Bexo: sell in 3 taps ad" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block"></div>`,`<div class="d" style="padding:0"><img src="img/bexo-shoes.webp" alt="Bexo: miles on them ad" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block"></div>`,`<div class="d" style="padding:0"><img src="img/bexo-lamp.webp" alt="Bexo: still lit ad" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block"></div>`,`<div class="d" style="padding:0"><img src="img/bexo-newtoyou.webp" alt="Bexo: new to you ad" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block"></div>`,`<div class="d" style="padding:0"><img src="img/bexo-denim.webp" alt="Bexo: broken in ad" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block"></div>`,`<div class="d" style="padding:0"><img src="img/bexo-shelter.webp" alt="Bexo: bus shelter poster" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block"></div>`,`<div class="d" style="padding:0"><img src="img/bexo-opened.webp" alt="Bexo: opened loved passed on ad" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block"></div>`,
+/*87-91 Qualiyoo*/`<div class="d" style="padding:0"><img src="img/qy-board.webp" alt="Qualiyoo: Meta case study and creatives board" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;object-position:center;display:block"></div>`,`<div class="d" style="padding:0"><img src="img/qy-report.webp" alt="Qualiyoo: clear report ad" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;object-position:left center;display:block"></div>`,`<div class="d" style="padding:0"><img src="img/qy-web.webp" alt="Qualiyoo: website and call-back page" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;object-position:center;display:block"></div>`,`<div class="d" style="padding:0"><img src="img/qy-case.webp" alt="Qualiyoo: before and after case study page" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;object-position:top;display:block"></div>`,`<div class="d" style="padding:0"><img src="img/qy-data.webp" alt="Qualiyoo: Meta sessions data page" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;object-position:top;display:block"></div>`];
+const card=(i,cls="")=>`<div class="cd ${cls}" data-d="${i}">${DS[i%DS.length]}</div>`;
+const sizeCards=root=>root.querySelectorAll(".cd").forEach(c=>{c.style.fontSize=(c.offsetWidth/15)+"px"});
+
+/* ---------- scene 1: ribbon through the headline ---------- */
+const MOB=innerWidth<720,rib=$("#rib"),NR=MOB?10:15,RO=[0,64,79,72,66,53,18,42,61,47,25,11,24,31,40,20,12,26,3,23,19,27,15,13,21,32,7,22,16,8,17,14,0];
+rib.innerHTML=RO.slice(0,NR).map(i=>card(i)).join("");sizeCards(rib);
+const rcs=[...rib.children],top=$("#top"),hl=$("#hl");let tt=0;
+function sceneTop(){const r=top.getBoundingClientRect(),p=cl(-r.top/(r.height-innerHeight)),W=innerWidth,H=innerHeight,cw=rcs[0].offsetWidth,mob=W<720;
+ if(r.bottom<0||r.top>H)return;
+ rcs.forEach((c,i)=>{const s=i/NR-1+p*1.45+0.12+tt*.5;
+  if(s<-.12||s>1.12){c.style.visibility='hidden';return}c.style.visibility='';c.style.opacity=cl(Math.min((s+.12)/.12,(1.12-s)/.12));
+  const x=-cw*.6+s*(W+cw*.6)-cw/2,y=H*(mob?.86:.92)-s*H*.62-Math.sin(s*Math.PI)*H*.08-Math.max(0,p-.78)*H*1.4-cw*.375,z=Math.sin(s*Math.PI)*(mob?220:420)-140,ry=(.5-s)*-38,rz=-14+s*10;
+  c.style.transform=`perspective(1100px) translate3d(${x}px,${y}px,${z}px) rotateY(${ry}deg) rotateZ(${rz}deg)`;c.style.zIndex=z>40?5:1});
+ const bl=p>.72?(p-.72)*30:0;if(hl._b!==bl){hl._b=bl;hl.style.filter=bl?`blur(${bl}px)`:"";hl.style.opacity=1-cl((p-.8)*5)}}
+
+/* ---------- scene 3: row + ask bar ---------- */
+const row=$("#row"),RW=[2,0,82,49,64,67,69,42,60,44,54,18,25,12,41,24,4,19,31,13,6,23,27,15,20,9,32,17,3,21,34,8,11,22,30,10,5,7,14,16];row.innerHTML=[...RW,...RW].map(i=>card(i)).join("");sizeCards(row);
+const rws=[...row.children];let rx=0;
+function sceneRow(){const r=row.getBoundingClientRect(),W=innerWidth;if(r.bottom<-200||r.top>innerHeight+200)return;const cw=rws[0].offsetWidth+14,tot=cw*rws.length/2;if(!still)rx=(rx+.5)%tot;
+ rws.forEach((c,i)=>{let x=((i*cw-rx)%(tot*2)+tot*2)%(tot*2)-cw;const t=(x+cw/2)/W-.5;c.style.transform=`translate3d(${x}px,${Math.abs(t)*-30}px,${-Math.abs(t)*260}px) rotateY(${t*-50}deg)`;c.style.zIndex=Math.round(100-Math.abs(t)*100)})}
+const asks=["An app launch","A D2C brand","Lower CAC on Meta","A B2B lead funnel","A new market in the NL"];let ai=0;
+if(!still)setInterval(()=>{const inp=$("#askin");if(document.activeElement!==inp){ai=(ai+1)%asks.length;inp.placeholder=asks[ai]}},2200);
+$("#ask").onsubmit=e=>{e.preventDefault();const v=$("#askin").value.trim()||$("#askin").placeholder;$("#askout").textContent=`“${v}”: let's talk about it. Taking you to contact…`;$("#cm").value=`I'd like to talk about: ${v}`;setTimeout(()=>$("#contact").scrollIntoView({behavior:still?"auto":"smooth"}),900)};
+
+/* ---------- scene 4: tunnel ---------- */
+const ring=$("#ring"),RINGS=MOB?3:5,PER=MOB?7:8,TO=[11,0,85,64,68,74,71,56,43,62,46,57,18,25,5,40,24,12,19,30,6,9,23,26,15,20,2,13,28,4,21,7,22,29,10,3,16,8,17,14,27];
+let th="";for(let k=0;k<RINGS;k++)for(let j=0;j<PER;j++)th+=card(TO[(k*PER+j)%TO.length]);ring.innerHTML=th;sizeCards(ring);
+const tcs=[...ring.children],tun=$("#tun"),core=$("#core"),fill=$("#fill");
+const tt2=$("#tt");tt2.innerHTML="<span class='b'>Emotion</span> moves people. <span class='b'>Numbers</span> prove it. I mix creative ideas with real data, so every campaign moves in one direction: toward the right customers.".split(/(<span[^>]*>[^<]*<\/span>|\s+)/).filter(s=>s&&!/^\s+$/.test(s)).map(w=>w.startsWith("<span")?w:`<span>${w}</span>`).join(" ");
+const tws=[...tt2.children];
+function sceneTun(){const r=tun.getBoundingClientRect(),H=innerHeight,W=innerWidth;if(r.bottom<0||r.top>H)return;const p=cl(-r.top/(r.height-H)),R=Math.max(W,H)*.42,cw=tcs[0].offsetWidth,depth=520;
+ tcs.forEach((c,i)=>{const k=Math.floor(i/PER),j=i%PER,a=j/PER*360+k*17+p*160;let z=((k*depth/1.6+p*depth*5)%(RINGS*depth/1.6))-RINGS*depth/1.6+200;
+  c.style.transform=`translate(${-cw/2}px,${-cw*.375}px) rotateZ(${a}deg) translateY(${-R}px) translateZ(${z}px) rotateX(-90deg)`;c.style.opacity=cl((z+RINGS*depth/1.6)/600)});
+ tws.forEach((w,i)=>w.classList.toggle("on",still||i/tws.length<p*2.2));
+ core.style.transform=`scale(${1+p*.6})`;fill.style.opacity=cl((p-.8)*5)}
+
+/* ---------- work grid + modal ---------- */
+const TH={qualiyoo:89,conversion:47,lucht:31,potatoo:24,geo:0,kpibot:5,seo:7,analytics:6,suppliable:40,truths:61,ads:53,sites:14,salesbuddy:8,kcs:64,bexo:79};
+const ORDER=["geo","analytics","qualiyoo","seo","salesbuddy","kpibot","conversion","suppliable"],CRE=["kcs","potatoo","lucht","truths","ads","bexo","sites"];
+const OI=ORDER.concat(CRE).map(id=>P.findIndex(p=>p.id==id)).filter(i=>i>=0);
+const gtile=i=>{const p=P[i];return `<button class="gi" data-id="${p.id}"><div class="th">${card(TH[p.id])}<span class="pl">▶</span></div><div class="mt"><span>${esc(p.title)}</span><span class="mono">${esc((p.tag||"Creative").split("·")[0].trim())}</span></div></button>`};
+$("#grid").innerHTML=OI.slice(0,ORDER.length).map(gtile).join("");$("#cgrid").innerHTML=OI.slice(ORDER.length).map(gtile).join("");sizeCards($("#cgrid"));sizeCards($("#grid"));
+const md=$("#md"),mb=$("#mb");let last=null;
+const num=v=>/^[\d$.,%~−+ ·sm]+$|^about /.test(v);
+function dx(p){let h="";(p.data||[]).forEach(d=>{h+=`<div class="dx"><h4>${esc(d.t)}</h4>`;
+ if(d.k=="table")h+=`<div class="dtw"><table class="dt"><thead><tr>${d.head.map((c,i)=>`<th class="${i?"n":""}">${esc(c)}</th>`).join("")}</tr></thead><tbody>${d.rows.map(r=>`<tr>${r.map((c,i)=>`<td class="${i&&num(c)?"n":""}" data-l="${esc(d.head[i])}">${esc(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
+ if(d.k=="bars")h+=`<div class="db">${d.rows.map(r=>`<div><span>${esc(r[0])}</span><i><b style="width:${Math.max(.6,r[1]/d.max*100)}%"></b></i><span>${esc(r[2])}</span></div>`).join("")}</div>`;
+ if(d.k=="viz")h+=`<div class="dsw vz" data-viz="${d.v}"></div>`;
+ if(d.k=="list")h+=`<div class="dl">${d.rows.map(r=>`<div><b>${esc(r[0])}</b><span>${esc(r[1])}</span></div>`).join("")}</div>`;
+ h+=`${d.note?`<p class="dn">${esc(d.note)}</p>`:""}</div>`});
+ if(p.learn)h+=`<div class="ld"><div><h4>What I learned</h4><ul>${p.learn.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div><div><h4>What I'd do differently</h4><ul>${p.diff.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div></div>`;
+ return h}
+function openCase(id){const j=OI.findIndex(i=>P[i].id==id);if(j<0)return;const p=P[OI[j]],n=P[OI[(j+1)%OI.length]];
+ mb.innerHTML=`<div class="mh">${p.imgs?`<img src="img/${p.hero}.webp" alt="${esc(p.title)} case study overview" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">`:card(TH[p.id])}<button class="mx" id="mx" aria-label="Close">✕</button></div><div class="mc">${p.tag?`<span class="mono" style="color:var(--mute)">${esc(p.tag)}</span>`:""}<h3 id="mdt">${esc(p.title)}</h3>${p.only?"":`<p class="l">${esc(p.sum)}</p>
+ <div class="mg"><div><h4>The problem</h4><p>${esc(p.prob)}</p><h4>The idea</h4><p>${esc(p.idea)}</p></div><div><h4>What I did</h4><ol>${p.moves.map(m=>`<li>${esc(m)}</li>`).join("")}</ol></div></div>
+ <div class="mr">${p.res.map(r=>`<div><b>${esc(r[0])}</b><span>${esc(r[1])}</span></div>`).join("")}</div>${dx(p)}`}${p.imgs?`<div class="mgal${p.flat?" flat":""}" style="--c:${p.flat||3};--ar:${p.ar||"4/5"}">${p.imgs.map(i=>`<figure>${DS[i]}</figure>`).join("")}</div>${p.gal2?`<p class="mono" style="margin:26px 0 0;font-size:12px;color:var(--mute)">${esc(p.gal2.t)}</p><div class="mgal flat" style="--c:${p.gal2.imgs.length};margin-top:10px">${p.gal2.imgs.map(i=>`<figure>${DS[i]}</figure>`).join("")}</div>`:""}`:""}
+ <div class="mf"><div class="tg">${(p.stack||[]).map(s=>`<span>${esc(s)}</span>`).join("")}${(p.links||[]).map(l=>`<a href="${esc(l[1])}" rel="noopener" style="font-size:12px;color:var(--acc);margin-left:6px">${esc(l[0])} ↗</a>`).join("")}</div><button class="btn" data-next="${n.id}">Next: ${esc(n.title)} →</button></div></div>`;
+ sizeCards(mb);window.vizFill&&vizFill(mb);md.classList.add("open");document.body.style.overflow="hidden";mb.scrollTop=0;setTimeout(()=>$("#mx").focus(),200)}
+function closeCase(){md.classList.remove("open");document.body.style.overflow="";last?.focus()}
+$("#cgrid").onclick=e=>{const b=e.target.closest(".gi");if(b){last=b;openCase(b.dataset.id)}};$("#grid").onclick=e=>{const b=e.target.closest(".gi");if(b){last=b;openCase(b.dataset.id)}};
+md.onclick=e=>{if(e.target===md||e.target.id=="mx")closeCase();const nx=e.target.closest("[data-next]");if(nx)openCase(nx.dataset.next)};
+addEventListener("keydown",e=>{if(e.key=="Escape"&&md.classList.contains("open"))closeCase()});
+
+/* ---------- ideas ---------- */
+const ID=[["1931","How Coca-Cola reinvented Santa Claus",["Before 1931, Santa was drawn as almost anything: a tall, thin man, an elf, even someone a bit scary. Coca-Cola didn't invent him, and he already wore red. It hired illustrator Haddon Sundblom to paint Santa for its Christmas ads.","Sundblom's warm, round, grandfatherly Santa appeared every year until 1964, and that version became the Santa most of us picture today."],"Attach your brand to a feeling people already love, then repeat it consistently for years."],
+["to xerox","How Xerox became a verb",["Xerox owned office copying so completely that people said \"can you xerox this?\" whatever machine they used. The dictionary now lists it as a verb.","That's also a trap: a brand name that becomes the everyday word can lose its trademark. Xerox has spent years asking people to say \"photocopy\" instead."],"Being top of mind is the goal, but a brand still has to protect what makes it different."],
+["feel → buy","Emotions shape marketing, and marketing shapes emotions",["People decide how they feel first, then find reasons, so marketing has to start with feelings.","Binet and Field's analysis of hundreds of IPA campaigns found emotional campaigns beat rational ones on brand measures and long-term business results, while rational messages tend to win short-term sales."],"If you can change how people feel, use it to connect them with what's right for them. Then check the numbers."]];
+$("#ii").innerHTML=ID.map((d,i)=>`<button class="ic" aria-expanded="false"><b>${esc(d[0])}</b><h3>${esc(d[1])}</h3><span class="more">Read →</span>${d[2].map(t=>`<p style="margin-top:10px">${esc(t)}</p>`).join("")}<p class="tk"><i>What I take from it:</i> ${esc(d[3])}</p></button>`).join("");
+$("#ii").onclick=e=>{const b=e.target.closest(".ic");if(b)b.setAttribute("aria-expanded",b.getAttribute("aria-expanded")!="true")};
+
+/* ---------- forms, photo, clock ---------- */
+$("#cf").onsubmit=e=>{e.preventDefault();const n=$("#cn").value.trim(),m=$("#ce").value.trim(),o=$("#cfo");if(!n||!/.+@.+\..+/.test(m)){o.textContent="Add your name and a valid email.";return}const msg=$("#cm").value.trim();o.textContent="Opening your email app…";location.href=`mailto:roshini@suppliable.in?subject=${encodeURIComponent("Hello from "+n)}&body=${encodeURIComponent((msg||"")+"\n\n"+n+" · "+m)}`};
+$("#cpm").onclick=async()=>{try{await navigator.clipboard.writeText("roshini@suppliable.in");$("#cpm").textContent="Copied"}catch(e){$("#cpm").textContent="roshini@suppliable.in"}setTimeout(()=>$("#cpm").textContent="Copy",2000)};
+const PHOTO="img/roshini.webp";if(PHOTO){const w=$("#phw");w.hidden=false;w.innerHTML=`<img src="${PHOTO}" alt="Portrait of Roshini" loading="lazy" decoding="async" width="900" height="1125">`}else $("#ab").classList.add("nophoto");
+
+/* ---------- nav state ---------- */
+const nav=$("#nav"),secs=["top","kit","dash","tests","play","calc","work","ideas","contact"].map(id=>document.getElementById(id));
+function navF(){const y=innerHeight*.4;let cur="top";for(const s of secs)if(s.getBoundingClientRect().top<y)cur=s.id;$("#nm").querySelectorAll("a").forEach(a=>a.classList.toggle("on",a.dataset.s==cur));
+ const tr=tun.getBoundingClientRect(),inT=tr.top<60&&tr.bottom>60,bl=$("#work").getBoundingClientRect().top<60;nav.classList.toggle("dark",inT||bl);nav.classList.toggle("blue",bl);}
+
+/* ---------- loop ---------- */
+let lastY=-1;function frame(){const y=scrollY,moved=y!==lastY;lastY=y;if(!still)tt=(tt+.00012)%.2;sceneTop();if(moved){sceneTun();navF()}sceneRow();if(!still)requestAnimationFrame(frame)}
+addEventListener("resize",()=>document.querySelectorAll("#rib,#row,#ring,#grid,#cgrid").forEach(sizeCards));
+if(still){addEventListener("scroll",()=>{sceneTop();sceneRow();sceneTun();navF()},{passive:true})}
+requestAnimationFrame(frame);setTimeout(()=>document.body.classList.add("ready"),100);
+document.querySelectorAll(".hl .w").forEach((w,i)=>w.style.transitionDelay=(200+i*70)+"ms");
+}
+</script>
+</body>
+</html>
